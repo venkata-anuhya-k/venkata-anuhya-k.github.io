@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Venkata Anuhya Kavalakuntla | Natural Hazards and Risk Researcher</title>
+<meta name="description" content="Venkata Anuhya Kavalakuntla: natural hazards and risk researcher working on flood damage modelling, seismic hazard, cascading events and catastrophe modelling with Python, SQL and GIS. Munich, Germany.">
+<meta name="keywords" content="natural hazards, flood damage modelling, flood vulnerability, seismic hazard, cascading events, catastrophe modelling, NatCat, risk analytics, Python, SQL, GIS, Munich, Germany">
+<meta property="og:title" content="Venkata Anuhya Kavalakuntla | Natural Hazards and Risk Researcher">
+<meta property="og:description" content="Flood damage, seismic hazard and catastrophe modelling with Python, SQL and GIS.">
+<meta property="og:type" content="profile">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Venkata Anuhya Kavalakuntla",
+  "jobTitle": "Natural Hazards and Risk Researcher",
+  "email": "venkataanuhya.k@outlook.com",
+  "address": {"@type": "PostalAddress", "addressLocality": "Munich", "addressCountry": "DE"},
+  "alumniOf": ["Bauhaus-Universität Weimar", "Jawaharlal Nehru Technological University Kakinada"],
+  "knowsAbout": ["Flood damage modelling", "Seismic hazard", "Cascading events", "Catastrophe modelling", "Python", "SQL", "GIS", "Natural hazards"],
+  "sameAs": ["https://www.linkedin.com/in/venkata-anuhya-k-88633b26b", "https://github.com/venkata-anuhya-k"]
+}
+</script>
+<style>
+  :root { --ink:#2b3440; --muted:#5f6670; --navy:#2f6f8f; --teal:#7a2e3d; --line:#e4ddd2; --bg:#faf7f2; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family: Arial, Helvetica, sans-serif; color:var(--ink); background:var(--bg); line-height:1.6; }
+  .wrap { max-width:960px; margin:0 auto; padding:0 24px; }
+  header { background:var(--navy); color:#fff; padding:48px 0 40px; }
+  .head { display:grid; grid-template-columns: 1fr 150px; gap:28px; align-items:center; }
+  h1 { margin:0 0 6px; font-size:2rem; line-height:1.15; }
+  .headline { margin:0 0 14px; opacity:.95; max-width:600px; }
+  .btns { display:flex; flex-wrap:wrap; gap:10px; margin-top:18px; }
+  .btn { display:inline-block; padding:9px 16px; border-radius:6px; text-decoration:none; font-weight:700; font-size:.9rem; border:2px solid #fff; color:#fff; }
+  .btn.solid { background:#fff; color:var(--navy); }
+  .avatar-img { width:150px; height:150px; border-radius:14px; object-fit:cover; display:block; }
+  nav.tabs { background:#fff; border-bottom:1px solid var(--line); position:sticky; top:0; z-index:10; }
+  nav.tabs .wrap { display:flex; flex-wrap:wrap; gap:4px; }
+  nav.tabs a { color:var(--muted); text-decoration:none; font-weight:700; font-size:.92rem; padding:14px 12px; border-bottom:3px solid transparent; }
+  nav.tabs a.active { color:var(--navy); border-bottom-color:var(--teal); }
+  main { padding:36px 0 56px; }
+  .view { display:none; }
+  .view.show { display:block; }
+  h2 { font-size:1.5rem; margin:0 0 6px; color:var(--navy); }
+  h3 { font-size:1.1rem; margin:22px 0 6px; color:var(--navy); }
+  .sub { color:var(--muted); margin:0 0 22px; }
+  p { margin:0 0 12px; }
+  ul { margin:0 0 12px; padding-left:20px; }
+  li { margin-bottom:6px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:10px; padding:20px; margin-bottom:14px; }
+  .grid2 { display:grid; grid-template-columns: 1fr 1fr; gap:14px; }
+  .card h3 { margin-top:0; }
+  .card a.more { color:var(--teal); font-weight:700; text-decoration:none; font-size:.92rem; }
+  .kw { display:flex; flex-wrap:wrap; gap:6px; margin:8px 0 0; }
+  .kw span { background:#e8f1f5; color:#245a72; padding:3px 9px; border-radius:10px; font-size:.78rem; font-weight:600; }
+  .back { display:inline-block; margin-bottom:16px; color:var(--teal); font-weight:700; text-decoration:none; }
+  .actions { display:flex; flex-wrap:wrap; gap:10px; margin-top:16px; }
+  .actions a { padding:9px 16px; border-radius:6px; font-weight:700; text-decoration:none; font-size:.9rem; background:var(--teal); color:#fff; }
+  .actions a.alt { background:#fff; color:var(--navy); border:2px solid var(--navy); }
+  .status { display:inline-block; background:#f6ecd9; color:#7a5a1f; border:1px solid #c9a66b; padding:2px 9px; border-radius:10px; font-size:.75rem; font-weight:700; margin-bottom:8px; }
+  .log { font-size:.9rem; margin:10px 0 0; }
+  svg [fill="#14365a"] { fill:#e07a2f; }
+  svg [stroke="#14365a"] { stroke:#e07a2f; }
+  svg [fill="#1f7f7f"] { fill:#2a9d8f; }
+  svg [stroke="#1f7f7f"] { stroke:#2a9d8f; }
+  svg [fill="#9fc7c7"] { fill:#f2b07a; }
+  svg [stroke="#9fc7c7"] { stroke:#f2b07a; }
+  svg [fill="#5fa3a3"] { fill:#2a9d8f; }
+  svg [stroke="#5fa3a3"] { stroke:#2a9d8f; }
+  svg [fill="#2f6f8f"] { fill:#e07a2f; }
+  svg [stroke="#2f6f8f"] { stroke:#e07a2f; }
+  svg [fill="#a9cbd9"] { fill:#2a9d8f; }
+  svg [stroke="#a9cbd9"] { stroke:#2a9d8f; }
+  svg [fill="#c9a66b"] { fill:#7b5ea7; }
+  svg [stroke="#c9a66b"] { stroke:#7b5ea7; }
+  .subtabs { display:flex; gap:8px; margin:0 0 22px; }
+  .subtab { padding:8px 16px; border:2px solid var(--navy); border-radius:6px; color:var(--navy); text-decoration:none; font-weight:700; font-size:.9rem; }
+  .subtab.active { background:var(--navy); color:#fff; }
+  .subpanel { display:none; }
+  .subpanel.show { display:block; }
+  .tl { position:relative; padding-left:26px; }
+  .tl::before { content:""; position:absolute; left:8px; top:6px; bottom:6px; width:2px; background:var(--line); }
+  .tl-item { position:relative; margin-bottom:22px; }
+  .tl-item::before { content:""; position:absolute; left:-23px; top:6px; width:12px; height:12px; border-radius:50%; background:var(--teal); }
+  .when { font-size:.82rem; font-weight:700; color:var(--teal); }
+  .where { font-size:.88rem; color:var(--muted); margin:0 0 4px; }
+  .tl-item ul { margin:0; }
+  .chart-title { font-weight:700; color:var(--navy); margin:0 0 6px; }
+  .note { font-size:.82rem; color:var(--muted); margin:10px 0 0; }
+  svg { width:100%; max-width:480px; height:auto; display:block; margin:0 auto; }
+  .flow { display:flex; flex-wrap:wrap; align-items:center; gap:8px; }
+  .flow .step { background:var(--navy); color:#fff; padding:7px 11px; border-radius:6px; font-size:.84rem; font-weight:700; }
+  .flow .arr { color:var(--teal); font-weight:800; }
+  footer { margin-top:56px; border-top:1px solid var(--line); background:#fff; padding:22px 0; color:var(--muted); font-size:.9rem; text-align:center; }
+  footer a { color:var(--teal); font-weight:700; }
+  @media print {
+    header, nav.tabs, footer, .actions, .view:not(#v-summary) { display:none !important; }
+    #v-summary { display:block !important; }
+    body, main { background:#fff !important; padding:0 !important; }
+    .card { border:1px solid #ccc; break-inside:avoid; }
+    main { padding:0; }
+  }
+  @media (max-width: 720px) {
+    .head { grid-template-columns:1fr; }
+    .avatar-img { width:120px; height:120px; order:-1; margin:0 auto; }
+    .grid2 { grid-template-columns:1fr; }
+    nav.tabs a { padding:12px 8px; font-size:.85rem; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap head">
+    <div>
+      <h1>Venkata Anuhya Kavalakuntla</h1>
+      <p class="headline">Natural hazards and risk researcher. Flood damage, seismic hazard and catastrophe modelling, with Python, SQL and GIS.</p>
+      <div class="btns">
+        <a class="btn" href="https://www.linkedin.com/in/venkata-anuhya-k-88633b26b" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/venkata-anuhya-k" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="mailto:venkataanuhya.k@outlook.com">Email</a>
+      </div>
+    </div>
+    <img class="avatar-img" src="photo.jpg" alt="Venkata Anuhya Kavalakuntla">
+  </div>
+</header>
+
+<nav class="tabs">
+  <div class="wrap">
+    <a href="#home" data-tab="home">Home</a>
+    <a href="#journey" data-tab="journey">Journey</a>
+    <a href="#projects" data-tab="projects">Projects</a>
+    <a href="#skills" data-tab="skills">Skills</a>
+    <a href="#research" data-tab="research">Research</a>
+    <a href="#now" data-tab="now">Now</a>
+    <a href="#contact" data-tab="contact">Contact</a>
+    <a href="#summary" data-tab="summary">Summary</a>
+  </div>
+</nav>
+
+<main class="wrap">
+
+<!-- SUMMARY -->
+<section class="view" id="v-summary">
+  <h2>Summary</h2>
+  <p class="sub">A one-page overview of the profile, experience and key work.</p>
+  <div class="actions" style="margin:0 0 20px;"><a href="#" onclick="window.print();return false;">Save summary as PDF</a></div>
+  <div class="card">
+    <h3>Profile</h3>
+    <p>Venkata Anuhya Kavalakuntla is a natural hazards and risk researcher based in Munich. Her work covers flood damage modelling, seismic hazard and catastrophe analytics, using Python, SQL and GIS.</p>
+    <h3>Education</h3>
+    <ul>
+      <li>M.Sc. Natural Hazards and Risks in Structural Engineering, Bauhaus-Universität Weimar (2022 to 2025)</li>
+      <li>B.Tech. Civil Engineering, JNTU Kakinada (2015 to 2019)</li>
+    </ul>
+    <h3>Experience</h3>
+    <ul>
+      <li>Munich Re, Modelling and Analytics: intern (2024 to 2025)</li>
+      <li>Bauhaus-Universität Weimar: student assistant (2023 to 2024)</li>
+      <li>State Government of Andhra Pradesh: licensed village surveyor (2019 to 2022)</li>
+    </ul>
+    <h3>Key work</h3>
+    <ul>
+      <li>Cascading seismic damage, 2023 Turkey–Syria sequence</li>
+      <li>Master's thesis on flood damage modelling with (re-)insurance perspectives, developed with an industry partner</li>
+      <li>Catastrophe portfolio analysis in SQL, a disaster database comparison and an LLM extraction pilot</li>
+    </ul>
+    <h3>Skills and languages</h3>
+    <p>Python, SQL, GIS, surveying and UAV photogrammetry. English (C2), German (B1, B2 course in progress), Telugu, Hindi.</p>
+    <h3>Contact</h3>
+    <p>venkataanuhya.k@outlook.com · Munich, Germany</p>
+  </div>
+</section>
+
+<!-- HOME -->
+<section class="view" id="v-home">
+  <h2>Turning flood and earthquake hazard into the damage and losses that matter.</h2>
+  <p class="sub">NatCat researcher in Munich, working on flood vulnerability, seismic hazard and catastrophe modelling with Python, SQL and GIS.</p>
+  <p>Venkata Anuhya Kavalakuntla turns hazard data into damage and loss estimates. She links flood and earthquake hazard to building exposure using Python, SQL and GIS, and tests how vulnerability assumptions change the results.</p>
+  <p>Trained in structural engineering and natural hazards at Bauhaus-Universität Weimar (M.Sc.), with a Munich Re thesis collaboration on flood vulnerability and building-level damage modelling. Earlier, she worked as a licensed surveyor in Andhra Pradesh, using GNSS/RTK, total stations, UAV photogrammetry and flood-zone mapping in GIS.</p>
+  <p>Focus areas: flood damage and vulnerability modelling, cascading seismic damage (ShakeMap, EMS-98), average annual loss, reinsurance and physical climate risk.</p>
+  <div class="kw"><span>NatCat</span><span>Flood damage modelling</span><span>Flood vulnerability</span><span>Seismic hazard</span><span>EMS-98</span><span>ShakeMap</span><span>Average annual loss</span><span>Reinsurance</span><span>Physical climate risk</span><span>Python</span><span>SQL</span><span>QGIS</span></div>
+</section>
+
+<!-- JOURNEY -->
+<section class="view" id="v-journey">
+  <h2>Journey</h2>
+  <p class="sub">From field surveying to hazard modelling.</p>
+  <nav class="subtabs"><a href="#" class="subtab active" data-sp="sp-pro">Professional</a><a href="#" class="subtab" data-sp="sp-edu">Education</a></nav>
+  <div class="subpanel show" id="sp-pro"><div class="tl">
+    <div class="tl-item">
+      <div class="when">2025 · Munich Re, Modelling and Analytics (master's thesis collaboration)</div>
+      <h3>Master's thesis</h3>
+      <ul>
+        <li>Developed a weighted, terrain-based flood vulnerability index and extended building-specific vulnerability modifiers with a flow-velocity parameter.</li>
+        <li>Validated the index across four Saxon catchments using building loss records from the Sächsische Aufbaubank.</li>
+        <li>Prepared and harmonised building-level data for about 9,000 buildings in QGIS and Python.</li>
+        <li>Ran a SAP2000 pushover analysis comparing static and combined flood loading.</li>
+      </ul>
+    </div>
+    <div class="tl-item">
+      <div class="when">2024 to 2025 · Munich Re, Modelling and Analytics</div>
+      <h3>Intern</h3>
+      <ul>
+        <li>Compared the effect of vulnerability modifiers on modelled losses.</li>
+        <li>Linked external hazard data to building-level data in Python and GIS.</li>
+      </ul>
+    </div>
+    <div class="tl-item">
+      <div class="when">2023 to 2024 · Bauhaus-Universität Weimar</div>
+      <h3>Student assistant</h3>
+      <ul>
+        <li>Assessed earthquake damage to more than 1,500 buildings in Antakya from satellite imagery.</li>
+      </ul>
+    </div>
+    <div class="tl-item">
+      <div class="when">2019 to 2022 · State Government of Andhra Pradesh</div>
+      <h3>Licensed village surveyor</h3>
+      <ul>
+        <li>Led a team of 15 on a 127-hectare pilot re-survey.</li>
+        <li>Collected GNSS/RTK, total station and UAV photogrammetry data, and mapped flood-prone areas in GIS.</li>
+      </ul>
+    </div>
+  </div></div>
+  <div class="subpanel" id="sp-edu"><div class="tl">
+    <div class="tl-item">
+      <div class="when">2022 to 2025 · Bauhaus-Universität Weimar</div>
+      <h3>M.Sc. Natural Hazards and Risks in Structural Engineering</h3>
+      <p class="where">Coursework includes primary hazards and risks, earthquake engineering, multi-hazard and risk assessment, secondary hazards, disaster management, GIS and building stock survey, and applied stochastics for risk assessment.</p>
+      <p>Special project and thesis are listed under <a href="#special">Projects</a>.</p>
+    </div>
+    <div class="tl-item">
+      <div class="when">2015 to 2019 · JNTU Kakinada</div>
+      <h3>B.Tech. Civil Engineering</h3>
+      <p class="where">Coursework includes water resources engineering and structural analysis and design.</p>
+    </div>
+  </div></div>
+</section>
+
+<!-- PROJECTS LIST -->
+<section class="view" id="v-projects">
+  <h2>Projects</h2>
+  <p class="sub">Select a project to see its overview, what was done, and where the work is published.</p>
+  <h3>Ongoing</h3>
+  <div class="grid2">
+    <div class="card">
+      <span class="status">Planned</span>
+      <h3>Rainfall-runoff model</h3>
+      <p>A self-built model linking rainfall, runoff and flood extent for a small catchment.</p>
+      <p class="note">Last updated: Dec 2026</p>
+      <ul class="log"><li>Dec 2026: planned, not yet started.</li></ul>
+    </div>
+    <div class="card">
+      <span class="status">Planned</span>
+      <h3>GNSS and GRACE time-series project</h3>
+      <p>A self-built project using GNSS and GRACE time series, to follow the rainfall-runoff model.</p>
+      <p class="note">Last updated: Dec 2026</p>
+      <ul class="log"><li>Dec 2026: planned, not yet started.</li></ul>
+    </div>
+  </div>
+  <h3>Completed</h3>
+  <div class="grid2">
+    <div class="card">
+      <h3>Cascading seismic damage</h3>
+      <p>Special project on the 2023 Turkey–Syria earthquake sequence.</p>
+      <div class="kw"><span>Seismic hazard</span><span>EMS-98</span><span>ShakeMap</span></div>
+      <a class="more" href="#special">Open project →</a>
+    </div>
+    <div class="card">
+      <h3>Catastrophe portfolio analysis in SQL</h3>
+      <p>Exposure checks and loss metrics on synthetic data.</p>
+      <div class="kw"><span>SQL</span><span>Catastrophe modelling</span></div>
+      <a class="more" href="#sql">Open project →</a>
+    </div>
+    <div class="card">
+      <h3>Disaster impact database comparison</h3>
+      <p>How two databases record the same tropical cyclones.</p>
+      <div class="kw"><span>Python</span><span>EM-DAT</span><span>Wikimpacts</span></div>
+      <a class="more" href="#db">Open project →</a>
+    </div>
+    <div class="card">
+      <h3>LLM impact-extraction pilot</h3>
+      <p>A blind test of extraction from English and Telugu news.</p>
+      <div class="kw"><span>LLM evaluation</span><span>Telugu</span><span>English</span></div>
+      <a class="more" href="#llm">Open project →</a>
+    </div>
+    <div class="card">
+      <h3>Master's thesis</h3>
+      <p>Flood damage modelling with (re-)insurance perspectives.</p>
+      <div class="kw"><span>Flood damage</span><span>Insurance</span></div>
+      <a class="more" href="#thesis">Open thesis →</a>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECT DETAIL: SPECIAL PROJECT -->
+<section class="view" id="v-special">
+  <a class="back" href="#projects">← All projects</a>
+  <h2>Cascading seismic damage</h2>
+  <p class="sub">Special project, Bauhaus-Universität Weimar · 12 ECTS</p>
+  <h3>Overview</h3>
+  <p>A study of how the 2023 Turkey–Syria earthquake sequence changed building damage. It looks at the mainshocks and the aftershocks that followed, and at how damage grades moved across successive events.</p>
+  <h3>What was done</h3>
+  <ul>
+    <li>Reviewed ShakeMap systems, their methods and their limitations for damage assessment.</li>
+    <li>Applied declustering methods and a completeness analysis to the earthquake catalogue.</li>
+    <li>Assigned EMS-98 damage grades to 17 buildings across three city sequences, with ShakeMap intensities for each event.</li>
+    <li>Proposed a procedure for combining building damage with ShakeMaps for cumulative assessment.</li>
+  </ul>
+  <div class="card">
+    <div class="chart-title">Damage grade: first and last recorded grade</div>
+    <svg viewBox="0 0 600 310" role="img" aria-label="Bar chart of damage grades for 17 buildings, first and last recorded grade">
+      <line x1="40" y1="260" x2="580" y2="260" stroke="#9aa6b2" stroke-width="1"/>
+      <rect x="60" y="84" width="28" height="176" fill="#14365a"/><text x="74" y="78" font-size="13" text-anchor="middle" font-weight="700" fill="#1b2430">8</text>
+      <rect x="160" y="172" width="28" height="88" fill="#14365a"/><text x="174" y="166" font-size="13" text-anchor="middle" font-weight="700" fill="#1b2430">4</text>
+      <rect x="194" y="238" width="28" height="22" fill="#1f7f7f"/><text x="208" y="232" font-size="13" text-anchor="middle" font-weight="700" fill="#1b2430">1</text>
+      <rect x="260" y="194" width="28" height="66" fill="#14365a"/><text x="274" y="188" font-size="13" text-anchor="middle" font-weight="700" fill="#1b2430">3</text>
+      <rect x="294" y="216" width="28" height="44" fill="#1f7f7f"/><text x="308" y="210" font-size="13" text-anchor="middle" font-weight="700" fill="#1b2430">2</text>
+      <rect x="394" y="150" width="28" height="110" fill="#1f7f7f"/><text x="408" y="144" font-size="13" text-anchor="middle" font-weight="700" fill="#1b2430">5</text>
+      <rect x="494" y="62" width="28" height="198" fill="#1f7f7f"/><text x="508" y="56" font-size="13" text-anchor="middle" font-weight="700" fill="#1b2430">9</text>
+      <text x="88" y="280" font-size="13" text-anchor="middle" fill="#5d6b7a">D1</text>
+      <text x="188" y="280" font-size="13" text-anchor="middle" fill="#5d6b7a">D2</text>
+      <text x="288" y="280" font-size="13" text-anchor="middle" fill="#5d6b7a">D3</text>
+      <text x="388" y="280" font-size="13" text-anchor="middle" fill="#5d6b7a">D4</text>
+      <text x="488" y="280" font-size="13" text-anchor="middle" fill="#5d6b7a">D5</text>
+      <rect x="60" y="292" width="12" height="12" fill="#14365a"/><text x="78" y="303" font-size="12" fill="#5d6b7a">First recorded grade (15 buildings)</text>
+      <rect x="390" y="292" width="12" height="12" fill="#1f7f7f"/><text x="408" y="303" font-size="12" fill="#5d6b7a">Last recorded grade (all 17)</text>
+    </svg>
+    <p class="note">EMS-98 grades. Two buildings had no recorded first grade and are excluded from the first-grade bars. Source: special project, Chapter 5 and Appendix B.</p>
+  </div>
+  <div class="card">
+    <div class="chart-title">Largest events in the catalogue, Mw 6.0 and above (mainshocks and aftershocks)</div>
+    <svg viewBox="0 0 600 240" role="img" aria-label="Bar chart of earthquakes of magnitude 6.0 and above in the 2023 sequence, bars from zero">
+      <text x="10" y="50" font-size="12" fill="#1b2430">6 Feb, 01:17</text>
+      <rect x="200" y="36" width="351" height="22" rx="3" fill="#14365a"/><text x="558" y="52" font-size="13" font-weight="700" fill="#1b2430" text-anchor="end">Mw 7.8</text>
+      <text x="10" y="86" font-size="12" fill="#1b2430">6 Feb, 01:28</text>
+      <rect x="200" y="72" width="301" height="22" rx="3" fill="#1f7f7f"/><text x="508" y="88" font-size="13" font-weight="700" fill="#1b2430" text-anchor="end">Mw 6.7</text>
+      <text x="10" y="122" font-size="12" fill="#1b2430">6 Feb, 10:24</text>
+      <rect x="200" y="108" width="338" height="22" rx="3" fill="#14365a"/><text x="545" y="124" font-size="13" font-weight="700" fill="#1b2430" text-anchor="end">Mw 7.5</text>
+      <text x="10" y="158" font-size="12" fill="#1b2430">6 Feb, 10:26</text>
+      <rect x="200" y="144" width="270" height="22" rx="3" fill="#1f7f7f"/><text x="478" y="160" font-size="13" font-weight="700" fill="#1b2430" text-anchor="end">Mw 6.0</text>
+      <text x="10" y="194" font-size="12" fill="#1b2430">6 Feb, 12:02</text>
+      <rect x="200" y="180" width="270" height="22" rx="3" fill="#1f7f7f"/><text x="478" y="196" font-size="13" font-weight="700" fill="#1b2430" text-anchor="end">Mw 6.0</text>
+      <text x="10" y="230" font-size="12" fill="#1b2430">20 Feb, 17:04</text>
+      <rect x="200" y="216" width="284" height="22" rx="3" fill="#1f7f7f"/><text x="492" y="232" font-size="13" font-weight="700" fill="#1b2430" text-anchor="end">Mw 6.3</text>
+    </svg>
+    <p class="note">Times in UTC, from the catalogue in the special project (Table 11). Bars start at zero, so length is proportional to magnitude.</p>
+  </div>
+  <h3>Method</h3>
+  <div class="flow">
+    <span class="step">Earthquake catalogue</span><span class="arr">→</span>
+    <span class="step">Declustering and completeness</span><span class="arr">→</span>
+    <span class="step">ShakeMap intensities</span><span class="arr">→</span>
+    <span class="step">EMS-98 damage grades</span><span class="arr">→</span>
+    <span class="step">Cumulative damage assessment</span>
+  </div>
+  <div class="kw" style="margin-top:14px;"><span>Seismic hazard</span><span>EMS-98</span><span>ShakeMap</span><span>Declustering</span><span>Cascading events</span></div>
+  <div class="actions"><a class="alt" href="#projects">Back to projects</a></div>
+</section>
+
+<!-- PROJECT DETAIL: SQL -->
+<section class="view" id="v-sql">
+  <a class="back" href="#projects">← All projects</a>
+  <h2>Catastrophe portfolio analysis in SQL</h2>
+  <p class="sub">Personal project · 2026 · Synthetic data</p>
+  <h3>Overview</h3>
+  <p>A small catastrophe portfolio built in SQLite, used to check exposure data quality and calculate the loss metrics a risk analyst would review.</p>
+  <h3>What was done</h3>
+  <ul>
+    <li>Checked exposure data for missing, duplicate and implausible values before any loss calculation.</li>
+    <li>Calculated average annual loss by hazard, and the effect of basements on flood losses.</li>
+    <li>Modelled an excess-of-loss reinsurance layer and compared results across model versions.</li>
+    <li>Wrote thirteen queries using joins, CTEs and window functions.</li>
+  </ul>
+  <div class="card">
+    <div class="chart-title">Results at a glance</div>
+    <svg viewBox="0 0 600 215" role="img" aria-label="Portfolio average annual loss by peril and the flood loss rate with and without a basement">
+      <text x="30" y="20" font-size="13" font-weight="700" fill="#2b3440">Portfolio average annual loss by peril</text>
+      <g transform="rotate(-90 110 88)" fill="none" stroke-width="18">
+        <circle cx="110" cy="88" r="42" stroke="#ece6da"/>
+        <circle cx="110" cy="88" r="42" stroke="#2f6f8f" stroke-dasharray="160.0 263.9" stroke-dashoffset="0"/>
+        <circle cx="110" cy="88" r="42" stroke="#a9cbd9" stroke-dasharray="89.8 263.9" stroke-dashoffset="-160.0"/>
+        <circle cx="110" cy="88" r="42" stroke="#c9a66b" stroke-dasharray="14.0 263.9" stroke-dashoffset="-249.8"/>
+      </g>
+      <text x="110" y="91" text-anchor="middle" font-size="13" font-weight="700" fill="#2b3440">€5.26m</text>
+      <text x="110" y="105" text-anchor="middle" font-size="11" fill="#5f6670">total AAL</text>
+      <rect x="200" y="36" width="12" height="12" fill="#2f6f8f"/>
+      <text x="220" y="46" font-size="12" fill="#2b3440">Flood €3.19m (61%)</text>
+      <rect x="200" y="62" width="12" height="12" fill="#a9cbd9"/>
+      <text x="220" y="72" font-size="12" fill="#2b3440">Windstorm €1.79m (34%)</text>
+      <rect x="200" y="88" width="12" height="12" fill="#c9a66b"/>
+      <text x="220" y="98" font-size="12" fill="#2b3440">Hail €0.28m (5%)</text>
+      <text x="30" y="150" font-size="13" font-weight="700" fill="#2b3440">Flood loss rate (‰ of total insured value)</text>
+      <text x="30" y="174" font-size="12" fill="#2b3440">With basement</text>
+      <rect x="120" y="160" width="150" height="20" fill="#2f6f8f"/>
+      <text x="278" y="174" font-size="12" font-weight="700" fill="#2b3440">1.60</text>
+      <text x="30" y="200" font-size="12" fill="#2b3440">Without</text>
+      <rect x="120" y="186" width="78" height="20" fill="#a9cbd9"/>
+      <text x="206" y="200" font-size="12" font-weight="700" fill="#2b3440">0.83</text>
+    </svg>
+    <p class="note">Synthetic property portfolio. Figures are the project's query results.</p>
+  </div>
+  <div class="kw"><span>SQL</span><span>SQLite</span><span>Catastrophe modelling</span><span>Average annual loss</span><span>Excess-of-loss</span><span>Exposure data</span></div>
+  <div class="actions"><a href="https://github.com/venkata-anuhya-k/cat-portfolio-sql" target="_blank" rel="noopener">View on GitHub</a><a class="alt" href="#projects">Back to projects</a></div>
+</section>
+
+<!-- PROJECT DETAIL: DB COMPARISON -->
+<section class="view" id="v-db">
+  <a class="back" href="#projects">← All projects</a>
+  <h2>Disaster impact database comparison</h2>
+  <p class="sub">Personal project · 2026 · Python</p>
+  <h3>Overview</h3>
+  <p>A comparison of how the EM-DAT and Wikimpacts databases record the impacts of the same tropical cyclones.</p>
+  <h3>What was done</h3>
+  <ul>
+    <li>Matched cyclone events between the two databases.</li>
+    <li>Analysed the differences in recorded impacts for each matched event.</li>
+  </ul>
+  <div class="card">
+    <div class="chart-title">Results at a glance</div>
+    <svg viewBox="0 0 600 230" role="img" aria-label="Coverage of nine cyclones across the two databases, with damage differences for two matched events">
+      <text x="30" y="20" font-size="13" font-weight="700" fill="#2b3440">Cyclones recorded, India 2020–2021 (9 in either database)</text>
+      <rect x="30" y="34" width="360" height="30" fill="#2f6f8f"/>
+      <rect x="390" y="34" width="120" height="30" fill="#a9cbd9"/>
+      <rect x="510" y="34" width="60" height="30" fill="#c9a66b"/>
+      <text x="210" y="54" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Both databases: 6</text>
+      <text x="450" y="54" text-anchor="middle" font-size="12" fill="#2b3440">EM-DAT only: 2</text>
+      <text x="540" y="54" text-anchor="middle" font-size="12" fill="#2b3440">1</text>
+      <text x="30" y="82" font-size="12" fill="#5f6670">Only in EM-DAT: Gulab, Shaheen. Only in Wikimpacts: Burevi.</text>
+      <text x="30" y="112" font-size="13" font-weight="700" fill="#2b3440">Damage difference between the databases (ratio, 1 = agree)</text>
+      <line x1="130" y1="150" x2="526" y2="150" stroke="#d8d2c6" stroke-width="2"/>
+      <line x1="130" y1="130" x2="193" y2="130" stroke="#c9a66b" stroke-width="3"/>
+      <circle cx="130" cy="130" r="5" fill="#2b3440"/>
+      <circle cx="193" cy="130" r="6" fill="#c9a66b"/>
+      <text x="30" y="134" font-size="12" fill="#2b3440">Amphan</text>
+      <text x="204" y="134" font-size="12" font-weight="700" fill="#2b3440">1.95×</text>
+      <line x1="130" y1="170" x2="500" y2="170" stroke="#c9a66b" stroke-width="3"/>
+      <circle cx="130" cy="170" r="5" fill="#2b3440"/>
+      <circle cx="500" cy="170" r="6" fill="#c9a66b"/>
+      <text x="30" y="174" font-size="12" fill="#2b3440">Nivar</text>
+      <text x="512" y="174" font-size="12" font-weight="700" fill="#2b3440">6.6×</text>
+      <text x="130" y="196" text-anchor="middle" font-size="11" fill="#5f6670">1 = agree</text>
+      <text x="328" y="196" text-anchor="middle" font-size="11" fill="#5f6670">4</text>
+      <text x="526" y="196" text-anchor="middle" font-size="11" fill="#5f6670">7</text>
+    </svg>
+    <p class="note">A small illustrative comparison, not a statistical test. Raw data are not included because of licence terms. Source: results in the project repository.</p>
+  </div>
+  <div class="kw"><span>Python</span><span>EM-DAT</span><span>Wikimpacts</span><span>Disaster databases</span><span>Tropical cyclones</span></div>
+  <div class="actions"><a href="https://github.com/venkata-anuhya-k/cyclone-impact-database-comparison" target="_blank" rel="noopener">View on GitHub</a><a class="alt" href="#projects">Back to projects</a></div>
+</section>
+
+<!-- PROJECT DETAIL: LLM -->
+<section class="view" id="v-llm">
+  <a class="back" href="#projects">← All projects</a>
+  <h2>LLM impact-extraction pilot</h2>
+  <p class="sub">Personal project · 2026 · Telugu and English</p>
+  <h3>Overview</h3>
+  <p>A blind test of how well a language model extracts disaster impacts from news reports about Cyclone Nivar, in English and Telugu.</p>
+  <h3>What was done</h3>
+  <ul>
+    <li>Annotated the impacts described in the news reports as a human reference.</li>
+    <li>Compared the model's extractions with that annotation, without publishing the article texts.</li>
+  </ul>
+  <p class="note">Only the annotation and comparison results are published.</p>
+  <div class="kw"><span>LLM evaluation</span><span>Information extraction</span><span>Telugu</span><span>English</span><span>Disaster impacts</span></div>
+  <div class="actions"><a href="https://github.com/venkata-anuhya-k/llm-impact-extraction-pilot" target="_blank" rel="noopener">View on GitHub</a><a class="alt" href="#projects">Back to projects</a></div>
+</section>
+
+<!-- PROJECT DETAIL: THESIS -->
+<section class="view" id="v-thesis">
+  <a class="back" href="#projects">← All projects</a>
+  <h2>Master's thesis</h2>
+  <p class="sub">Flood damage modelling taking into account (re-)insurance perspectives · Bauhaus-Universität Weimar · Developed with an industry partner</p>
+  <h3>Summary</h3>
+  <p>The thesis models flood damage to buildings using a terrain-based measure of flood vulnerability. The measure is a weighted linear index, the Terrain Velocity Index (TVI), built from terrain and land-cover inputs, including CORINE land cover and 2002 flood extents.</p>
+  <h3>Data and method</h3>
+  <ul>
+    <li>Building-level data from EDAC Weimar, harmonised and cleaned to about 9,000 buildings using QGIS and Python.</li>
+    <li>The index was developed and validated across four catchments in Saxony.</li>
+    <li>Loss estimates were produced for five Saxon study areas and compared with building loss records from the Sächsische Aufbaubank, obtained through the Earthquake Damage Analysis Center (EDAC) Weimar.</li>
+    <li>Structural response was analysed with a SAP2000 pushover analysis, comparing static and combined flood loading.</li>
+  </ul>
+  <p class="note">Results are not shown on this page.</p>
+  <div class="actions"><a class="alt" href="#projects">Back to projects</a></div>
+</section>
+
+<!-- SKILLS -->
+<section class="view" id="v-skills">
+  <h2>Skills and tools</h2>
+  <p class="sub">Grouped by use.</p>
+  <div class="grid2">
+    <div class="card"><h3>Programming and data</h3><div class="kw"><span>Python</span><span>Pandas</span><span>NumPy</span><span>GeoPandas</span><span>SciPy</span><span>R</span><span>SQL</span><span>Git</span></div></div>
+    <div class="card"><h3>GIS and hazard modelling</h3><div class="kw"><span>QGIS</span><span>ArcGIS</span><span>Google Earth Engine</span><span>HEC-RAS (UNESCO training)</span><span>openLISEM (training)</span></div></div>
+    <div class="card"><h3>Surveying and setting out</h3><div class="kw"><span>GNSS/RTK</span><span>DGPS</span><span>Total station (Leica, Topcon)</span><span>UAV photogrammetry</span><span>CloudCompare</span><span>AutoCAD 2D</span></div></div>
+    <div class="card"><h3>Structural and earthquake engineering</h3><div class="kw"><span>Eurocode 8</span><span>SAP2000 (pushover analysis)</span><span>STAAD</span><span>Revit</span><span>EMS-98 damage grading</span></div></div>
+    <div class="card"><h3>Languages</h3><p>English (C2), German (B1, B2 course in progress), Telugu, Hindi.</p></div>
+  </div>
+</section>
+
+<!-- RESEARCH -->
+<section class="view" id="v-research">
+  <h2>Research interests</h2>
+  <p class="sub">Four research areas, each shown with a simple illustration. The shapes are illustrative, not data.</p>
+  <div class="grid2">
+    <div class="card">
+      <svg viewBox="0 0 300 170" style="max-height:110px;width:auto;margin:0 auto 10px;" role="img" aria-label="Illustrative depth-damage curve rising in an S-shape">
+        <line x1="40" y1="140" x2="280" y2="140" stroke="#9aa6b2"/>
+        <line x1="40" y1="20" x2="40" y2="140" stroke="#9aa6b2"/>
+        <path d="M40,140 C110,140 150,70 220,40 S265,25 280,22" fill="none" stroke="#1f7f7f" stroke-width="4" stroke-linecap="round"/>
+        <text x="160" y="162" text-anchor="middle" font-size="11" fill="#5d6b7a">Flood depth</text>
+        <text x="14" y="80" font-size="11" fill="#5d6b7a" transform="rotate(-90 14 80)">Damage</text>
+      </svg>
+      <h3>Flood damage and vulnerability</h3>
+      <p>How flow velocity and inundation depth translate into building damage.</p>
+    </div>
+    <div class="card">
+      <svg viewBox="0 0 300 170" style="max-height:110px;width:auto;margin:0 auto 10px;" role="img" aria-label="Illustrative damage steps over time, with one large jump followed by smaller ones">
+        <line x1="30" y1="140" x2="280" y2="140" stroke="#9aa6b2"/>
+        <path d="M30,130 H80 V95 H120 V55 H150 V80 H170 V50 H200 V35 H240 V28 H280" fill="none" stroke="#14365a" stroke-width="4" stroke-linejoin="round"/>
+        <circle cx="120" cy="55" r="5" fill="#1f7f7f"/>
+        <circle cx="200" cy="35" r="5" fill="#1f7f7f"/>
+        <text x="155" y="162" text-anchor="middle" font-size="11" fill="#5d6b7a">Successive events</text>
+      </svg>
+      <h3>Cascading and compound hazards</h3>
+      <p>How one event changes the damage from the next, from aftershocks to flood sequences.</p>
+    </div>
+    <div class="card">
+      <svg viewBox="0 0 300 170" style="max-height:110px;width:auto;margin:0 auto 10px;" role="img" aria-label="Illustrative concentric contours spreading from a central point">
+        <ellipse cx="150" cy="85" rx="120" ry="70" fill="none" stroke="#9fc7c7" stroke-width="2"/>
+        <ellipse cx="150" cy="85" rx="85" ry="50" fill="none" stroke="#5fa3a3" stroke-width="2"/>
+        <ellipse cx="150" cy="85" rx="50" ry="28" fill="none" stroke="#1f7f7f" stroke-width="2"/>
+        <circle cx="150" cy="85" r="7" fill="#14365a"/>
+      </svg>
+      <h3>Seismic hazard and risk</h3>
+      <p>Ground-shaking maps, EMS-98 damage assessment and declustering of earthquake catalogues.</p>
+    </div>
+    <div class="card">
+      <svg viewBox="0 0 300 170" style="max-height:110px;width:auto;margin:0 auto 10px;" role="img" aria-label="Illustrative rainfall bars above a river flow curve">
+        <g fill="#9fc7c7">
+          <rect x="40" y="12" width="14" height="28"/><rect x="66" y="12" width="14" height="44"/><rect x="92" y="12" width="14" height="20"/><rect x="118" y="12" width="14" height="60"/><rect x="144" y="12" width="14" height="36"/>
+        </g>
+        <path d="M30,150 C70,150 90,140 120,110 S170,60 200,55 S250,100 280,140" fill="none" stroke="#14365a" stroke-width="4" stroke-linecap="round"/>
+        <text x="155" y="166" text-anchor="middle" font-size="11" fill="#5d6b7a">Rainfall and river flow</text>
+      </svg>
+      <h3>Hydrological hazards and risk</h3>
+      <p>The links between the water cycle, extreme rainfall and their consequences.</p>
+    </div>
+  </div>
+</section>
+
+<!-- NOW -->
+<section class="view" id="v-now">
+  <h2>Now</h2>
+  <p>Working on flood and seismic hazard analysis, building a rainfall-runoff model as a self-built project, and continuing German studies towards B2 in 2027.</p>
+</section>
+
+<!-- CONTACT -->
+<section class="view" id="v-contact">
+  <h2>Contact</h2>
+  <p class="sub">Open to conversations on flood and seismic risk, damage modelling and catastrophe analytics.</p>
+  <div class="actions">
+    <a href="mailto:venkataanuhya.k@outlook.com">Email</a>
+    <a class="alt" href="https://www.linkedin.com/in/venkata-anuhya-k-88633b26b" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="alt" href="https://github.com/venkata-anuhya-k" target="_blank" rel="noopener">GitHub</a>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">Venkata Anuhya Kavalakuntla · Munich, Germany · <a href="mailto:venkataanuhya.k@outlook.com">Email</a></div>
+</footer>
+
+<script>
+  var routes = {
+    summary: 'v-summary', home: 'v-home', journey: 'v-journey', projects: 'v-projects',
+    special: 'v-special', sql: 'v-sql', db: 'v-db', llm: 'v-llm', thesis: 'v-thesis',
+    skills: 'v-skills', research: 'v-research', now: 'v-now', contact: 'v-contact'
+  };
+  var tabFor = { 'v-summary':'summary', 'v-home':'home', 'v-journey':'journey', 'v-projects':'projects', 'v-special':'projects', 'v-sql':'projects', 'v-db':'projects', 'v-llm':'projects', 'v-thesis':'projects', 'v-skills':'skills', 'v-research':'research', 'v-now':'now', 'v-contact':'contact' };
+  function route() {
+    var key = (location.hash || '#home').slice(1);
+    if (!routes[key]) key = 'home';
+    var viewId = routes[key];
+    document.querySelectorAll('.view').forEach(function (v) { v.classList.remove('show'); });
+    document.getElementById(viewId).classList.add('show');
+    var tab = tabFor[viewId];
+    document.querySelectorAll('nav.tabs a').forEach(function (a) {
+      a.classList.toggle('active', a.getAttribute('data-tab') === tab);
+    });
+    window.scrollTo(0, 0);
+  }
+  document.querySelectorAll('.subtab').forEach(function (b) {
+    b.addEventListener('click', function (e) {
+      e.preventDefault();
+      document.querySelectorAll('.subtab').forEach(function (x) { x.classList.remove('active'); });
+      document.querySelectorAll('.subpanel').forEach(function (p) { p.classList.remove('show'); });
+      b.classList.add('active');
+      document.getElementById(b.getAttribute('data-sp')).classList.add('show');
+    });
+  });
+  window.addEventListener('hashchange', route);
+  route();
+</script>
+
+</body>
+</html>
