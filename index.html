@@ -60,6 +60,12 @@
   .actions a.alt { background:#fff; color:var(--navy); border:2px solid var(--navy); }
   .status { display:inline-block; background:#f6ecd9; color:#7a5a1f; border:1px solid #c9a66b; padding:2px 9px; border-radius:10px; font-size:.75rem; font-weight:700; margin-bottom:8px; }
   .log { font-size:.9rem; margin:10px 0 0; }
+  .status.done { background:#e3f1ec; color:#1f6b55; border-color:#7fbfa9; }
+  .status.plan { background:#eef0f3; color:#5f6670; border-color:#c3c9d1; }
+  img.fig { width:100%; height:auto; display:block; border-radius:6px; }
+  table.res { width:100%; border-collapse:collapse; font-size:.9rem; }
+  table.res th, table.res td { text-align:left; padding:7px 8px; border-bottom:1px solid var(--line); vertical-align:top; }
+  table.res th { color:var(--navy); }
   svg [fill="#14365a"] { fill:#e07a2f; }
   svg [stroke="#14365a"] { stroke:#e07a2f; }
   svg [fill="#1f7f7f"] { fill:#2a9d8f; }
@@ -74,7 +80,7 @@
   svg [stroke="#a9cbd9"] { stroke:#2a9d8f; }
   svg [fill="#c9a66b"] { fill:#7b5ea7; }
   svg [stroke="#c9a66b"] { stroke:#7b5ea7; }
-  .subtabs { display:flex; gap:8px; margin:0 0 22px; }
+  .subtabs { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 22px; }
   .subtab { padding:8px 16px; border:2px solid var(--navy); border-radius:6px; color:var(--navy); text-decoration:none; font-weight:700; font-size:.9rem; }
   .subtab.active { background:var(--navy); color:#fff; }
   .subpanel { display:none; }
@@ -162,6 +168,7 @@
     </ul>
     <h3>Key work</h3>
     <ul>
+      <li>Germany's water extremes: multi-year drought since 1950 from ERA5-Land and GRACE (Module A complete)</li>
       <li>Cascading seismic damage, 2023 Turkey–Syria sequence</li>
       <li>Master's thesis on flood damage modelling with (re-)insurance perspectives, developed with an industry partner</li>
       <li>Catastrophe portfolio analysis in SQL, a disaster database comparison and an LLM extraction pilot</li>
@@ -245,11 +252,13 @@
   <h3>Ongoing</h3>
   <div class="grid2">
     <div class="card">
-      <span class="status">In progress</span>
-      <h3>The 2018–2020 drought in Germany: soil, water storage and ground motion</h3>
-      <p>A data analysis of Central Europe's 2018–2020 multi-year drought, comparing ERA5-Land soil moisture, GRACE-FO total water storage and GNSS vertical ground motion at German stations. Python, public data only.</p>
-      <p class="note">Last updated: Dec 2026</p>
-      <ul class="log"><li>Dec 2026: started; data access and processing workflow being set up.</li></ul>
+      <span class="status">In progress · Module A complete</span>
+      <h3>Germany's water extremes: drought, soil water and ground motion</h3>
+      <p>An exploratory analysis of German water extremes with open data: multi-year soil-moisture drought since 1950 (ERA5-Land, GRACE), soil moisture before the 2016 and 2021 floods, and GNSS ground motion as a water-storage signal.</p>
+      <div class="kw"><span>Drought</span><span>ERA5-Land</span><span>GRACE</span><span>Python</span></div>
+      <p class="note">Last updated: 17 Dec 2026</p>
+      <ul class="log"><li>17 Dec 2026: Module A (drought, 1950–2024) complete; release v0.1.0 with DOI.</li><li>Dec 2026: started; data access and processing workflow set up.</li></ul>
+      <a class="more" href="#drought">Open project →</a>
     </div>
   </div>
   <h3>Completed</h3>
@@ -290,6 +299,94 @@
       <div class="kw"><span>Flood damage</span><span>Insurance</span></div>
       <a class="more" href="#thesis">Open thesis →</a>
     </div>
+  </div>
+</section>
+
+<!-- PROJECT DETAIL: DROUGHT / WATER EXTREMES -->
+<section class="view" id="v-drought">
+  <a class="back" href="#projects">← All projects</a>
+  <h2>Germany's water extremes: drought, soil water and ground motion</h2>
+  <p class="sub">Personal project · 2026 · Python · ERA5-Land, GRACE, GNSS · Exploratory analysis, not peer-reviewed</p>
+  <nav class="subtabs"><a href="#" class="subtab active" data-sp="dr-a">Module A · Drought</a><a href="#" class="subtab" data-sp="dr-b">Module B · Floods</a><a href="#" class="subtab" data-sp="dr-c">Module C · Ground motion</a></nav>
+
+  <div class="subpanel show" id="dr-a">
+    <span class="status done">Complete · v0.1.0, Dec 2026</span>
+    <h3>Overview</h3>
+    <p>How unusual was the 2018–2020 drought in Germany, where did it hit, how deep did it reach, and what drove it? Module A answers these questions for 1950–2024 with ERA5-Land root-zone soil moisture (0–100 cm) and GRACE/GRACE-FO total water storage.</p>
+    <h3>Key results</h3>
+    <div class="card">
+      <table class="res">
+        <tr><th>Question</th><th>Result</th></tr>
+        <tr><td>How long?</td><td>The root zone was in drought for 24 of the 36 months of 2018–2020. November 2018 is the driest month relative to normal since 1950.</td></tr>
+        <tr><td>How severe?</td><td>March 2018 – April 2019 is the most severe of 32 drought events since 1950, ahead of 2003–04.</td></tr>
+        <tr><td>Where?</td><td>The drought moved: nationwide in 2018, the east in 2019, the west in 2020. Only the east was dry in all three years.</td></tr>
+        <tr><td>How deep?</td><td>GRACE confirms the signal (r = 0.49). The root zone recovered in 2021, but water below 1 m stayed about 6 cm short until 2023.</td></tr>
+        <tr><td>Why?</td><td>Rain deficits were similar in all major droughts, but the share explained by extra evaporation rose from 17% before 2000 to 55% in 2018–19 and about 70% in 2020 and 2022.</td></tr>
+      </table>
+    </div>
+    <div class="card">
+      <div class="chart-title">A1 · Where the 2018–2020 drought was: drought months per 11 km grid cell</div>
+      <img class="fig" src="https://raw.githubusercontent.com/venkata-anuhya-k/germany-water-extremes/main/figures/A1_drought_months_map_2018_2020.png" alt="Maps of drought months per grid cell in Germany for 2018, 2019, 2020 and all three years" loading="lazy">
+    </div>
+    <div class="card">
+      <div class="chart-title">A2 · Soil moisture, rain and temperature anomalies, 2015–2022</div>
+      <img class="fig" src="https://raw.githubusercontent.com/venkata-anuhya-k/germany-water-extremes/main/figures/A2_germany_soil_moisture_2015_2022.png" alt="Time series of German root-zone soil moisture, precipitation and temperature anomalies, 2015 to 2022" loading="lazy">
+    </div>
+    <div class="card">
+      <div class="chart-title">A3 · Drought event catalogue, 1950–2024</div>
+      <img class="fig" src="https://raw.githubusercontent.com/venkata-anuhya-k/germany-water-extremes/main/figures/A3_drought_catalogue_1950_2024.png" alt="Bar chart of 32 drought events since 1950 by severity and duration" loading="lazy">
+    </div>
+    <div class="card">
+      <div class="chart-title">A4 · GRACE total water storage vs ERA5-Land root-zone water</div>
+      <img class="fig" src="https://raw.githubusercontent.com/venkata-anuhya-k/germany-water-extremes/main/figures/A4_grace_vs_era5_2002_2024.png" alt="GRACE total water storage and ERA5-Land root-zone water anomalies, and storage below one metre, 2002 to 2024" loading="lazy">
+    </div>
+    <div class="card">
+      <div class="chart-title">A5 · Missing rain vs extra evaporation in the seven most severe droughts</div>
+      <img class="fig" src="https://raw.githubusercontent.com/venkata-anuhya-k/germany-water-extremes/main/figures/A5_drought_drivers.png" alt="Regression-based split of drought deficits into rain and evaporation parts for seven events" loading="lazy">
+    </div>
+    <h3>Method</h3>
+    <div class="flow">
+      <span class="step">Earth Engine export</span><span class="arr">→</span>
+      <span class="step">Anomalies vs 1991–2020</span><span class="arr">→</span>
+      <span class="step">Percentiles and drought months</span><span class="arr">→</span>
+      <span class="step">Events and maps</span><span class="arr">→</span>
+      <span class="step">GRACE check</span><span class="arr">→</span>
+      <span class="step">Driver regression</span>
+    </div>
+    <h3>Limitations</h3>
+    <ul>
+      <li>ERA5-Land soil moisture is modelled, not measured; GRACE resolution is about 300 km.</li>
+      <li>Event results depend on the 20th-percentile threshold and the pooling rule; 2018–19 stays first with a two-month pooling rule.</li>
+      <li>The driver split is statistical, not causal: rain and evaporation anomalies are correlated.</li>
+    </ul>
+    <div class="kw"><span>Multi-year drought</span><span>Soil moisture</span><span>ERA5-Land</span><span>GRACE</span><span>Google Earth Engine</span><span>Python</span><span>Climate extremes</span></div>
+    <div class="actions"><a href="https://github.com/venkata-anuhya-k/germany-water-extremes" target="_blank" rel="noopener">View on GitHub</a><a href="https://doi.org/10.5281/zenodo.25321771" target="_blank" rel="noopener">DOI 10.5281/zenodo.25321771</a><a class="alt" href="#projects">Back to projects</a></div>
+  </div>
+
+  <div class="subpanel" id="dr-b">
+    <span class="status plan">Planned</span>
+    <h3>Overview</h3>
+    <p>How wet was the soil before Germany's recent flash floods? Module B looks at antecedent soil moisture before the 2016 Braunsbach and Simbach floods and the July 2021 Ahr and Erft floods, and asks how much the soil state shaped the runoff.</p>
+    <h3>Planned work</h3>
+    <ul>
+      <li>Soil moisture in the days and weeks before each event from ERA5-Land, compared with the same calendar period in other years.</li>
+      <li>Event rainfall from ERA5-Land hourly data compared with DWD station observations.</li>
+      <li>A simple SCS curve-number runoff storyline: the same rain falling on dry, normal and wet soil.</li>
+    </ul>
+    <div class="kw"><span>Flash floods</span><span>Antecedent soil moisture</span><span>ERA5-Land hourly</span><span>DWD</span><span>Runoff</span></div>
+  </div>
+
+  <div class="subpanel" id="dr-c">
+    <span class="status plan">Planned</span>
+    <h3>Overview</h3>
+    <p>Can the ground itself show the drought? When water storage falls, the land surface rises by a few millimetres as the load decreases. Module C compares GNSS vertical motion at German stations with modelled hydrological loading and with GRACE.</p>
+    <h3>Planned work</h3>
+    <ul>
+      <li>Daily GNSS vertical positions for selected German stations from the Nevada Geodetic Laboratory.</li>
+      <li>Comparison with hydrological and atmospheric loading predictions and with GRACE total water storage, 2018–2022.</li>
+      <li>A station outside Germany as a contrast case.</li>
+    </ul>
+    <div class="kw"><span>GNSS</span><span>Hydrological loading</span><span>GRACE</span><span>Geodesy</span></div>
   </div>
 </section>
 
@@ -648,7 +745,7 @@
 <!-- NOW -->
 <section class="view" id="v-now">
   <h2>Now</h2>
-  <p>Working on flood and seismic hazard analysis, analysing the 2018–2020 drought in Germany with soil moisture, GRACE-FO and GNSS data, and continuing German studies towards B2 in 2027.</p>
+  <p>Working on <a href="#drought">Germany's water extremes</a>: the drought module (1950–2024, ERA5-Land and GRACE) is complete; next are soil moisture before the 2016 and 2021 floods and GNSS ground motion. Also continuing German studies towards B2 in 2027.</p>
 </section>
 
 <!-- CONTACT -->
@@ -671,10 +768,10 @@
 <script>
   var routes = {
     summary: 'v-summary', home: 'v-home', journey: 'v-journey', projects: 'v-projects',
-    special: 'v-special', sql: 'v-sql', db: 'v-db', llm: 'v-llm', refhyne: 'v-refhyne', thesis: 'v-thesis',
+    drought: 'v-drought', special: 'v-special', sql: 'v-sql', db: 'v-db', llm: 'v-llm', refhyne: 'v-refhyne', thesis: 'v-thesis',
     skills: 'v-skills', research: 'v-research', now: 'v-now', contact: 'v-contact'
   };
-  var tabFor = { 'v-summary':'summary', 'v-home':'home', 'v-journey':'journey', 'v-projects':'projects', 'v-special':'projects', 'v-sql':'projects', 'v-db':'projects', 'v-llm':'projects', 'v-refhyne':'projects', 'v-thesis':'projects', 'v-skills':'skills', 'v-research':'research', 'v-now':'now', 'v-contact':'contact' };
+  var tabFor = { 'v-summary':'summary', 'v-home':'home', 'v-journey':'journey', 'v-projects':'projects', 'v-drought':'projects', 'v-special':'projects', 'v-sql':'projects', 'v-db':'projects', 'v-llm':'projects', 'v-refhyne':'projects', 'v-thesis':'projects', 'v-skills':'skills', 'v-research':'research', 'v-now':'now', 'v-contact':'contact' };
   function route() {
     var key = (location.hash || '#home').slice(1);
     if (!routes[key]) key = 'home';
@@ -690,8 +787,9 @@
   document.querySelectorAll('.subtab').forEach(function (b) {
     b.addEventListener('click', function (e) {
       e.preventDefault();
-      document.querySelectorAll('.subtab').forEach(function (x) { x.classList.remove('active'); });
-      document.querySelectorAll('.subpanel').forEach(function (p) { p.classList.remove('show'); });
+      var scope = b.closest('.view');
+      scope.querySelectorAll('.subtab').forEach(function (x) { x.classList.remove('active'); });
+      scope.querySelectorAll('.subpanel').forEach(function (p) { p.classList.remove('show'); });
       b.classList.add('active');
       document.getElementById(b.getAttribute('data-sp')).classList.add('show');
     });
