@@ -264,12 +264,12 @@
   <h3>Ongoing</h3>
   <div class="grid2">
     <div class="card">
-      <span class="status">In progress · Module A complete</span>
+      <span class="status">In progress · Module A complete, Module B started</span>
       <h3>Germany's water extremes: drought, soil water and ground motion</h3>
-      <p>An exploratory analysis of German water extremes with open data: multi-year soil-moisture drought since 1950 (ERA5-Land, GRACE), soil moisture before the 2016 and 2021 floods, and GNSS ground motion as a water-storage signal.</p>
-      <div class="kw"><span>Drought</span><span>ERA5-Land</span><span>GRACE</span><span>Python</span></div>
-      <p class="note">Last updated: 17 Dec 2026</p>
-      <ul class="log"><li>17 Dec 2026: Module A (drought, 1950–2024) complete; release v0.1.0 with DOI.</li><li>Dec 2026: started; data access and processing workflow set up.</li></ul>
+      <p>An exploratory analysis of German water extremes with open data: multi-year soil-moisture drought since 1950 (ERA5-Land, GRACE), drought in CMIP6 climate models, GNSS ground motion as a water-storage signal, and machine learning under a changing climate.</p>
+      <div class="kw"><span>Drought</span><span>ERA5-Land</span><span>GRACE</span><span>CMIP6</span><span>Python</span></div>
+      <p class="note">Last updated: 18 Dec 2026</p>
+      <ul class="log"><li>18 Dec 2026: Module B (CMIP6 climate models) started; data for 44 model runs downloaded.</li><li>17 Dec 2026: Module A (drought, 1950–2024) complete; release v0.1.0 with DOI.</li><li>Dec 2026: started; data access and processing workflow set up.</li></ul>
       <a class="more" href="#drought">Open project →</a>
     </div>
   </div>
@@ -318,8 +318,8 @@
 <section class="view" id="v-drought">
   <a class="back" href="#projects">← All projects</a>
   <h2>Germany's water extremes: drought, soil water and ground motion</h2>
-  <p class="sub">Personal project · 2026 · Python · ERA5-Land, GRACE, GNSS · Exploratory analysis, not peer-reviewed</p>
-  <nav class="subtabs"><a href="#" class="subtab active" data-sp="dr-a">Module A · Drought</a><a href="#" class="subtab" data-sp="dr-b">Module B · Floods</a><a href="#" class="subtab" data-sp="dr-c">Module C · Ground motion</a></nav>
+  <p class="sub">Personal project · 2026 · Python · ERA5-Land, GRACE, CMIP6, GNSS · Exploratory analysis, not peer-reviewed</p>
+  <nav class="subtabs"><a href="#" class="subtab active" data-sp="dr-a">Module A · Drought</a><a href="#" class="subtab" data-sp="dr-b">Module B · Climate models</a><a href="#" class="subtab" data-sp="dr-c">Module C · Ground motion</a><a href="#" class="subtab" data-sp="dr-d">Module D · Machine learning</a></nav>
 
   <div class="subpanel show" id="dr-a">
     <span class="status done">Complete · v0.1.0, Dec 2026</span>
@@ -376,29 +376,44 @@
   </div>
 
   <div class="subpanel" id="dr-b">
-    <span class="status plan">Planned</span>
+    <span class="status">In progress · started Dec 2026</span>
     <h3>Overview</h3>
-    <p>How wet was the soil before Germany's recent flash floods? Module B looks at antecedent soil moisture before the 2016 Braunsbach and Simbach floods and the July 2021 Ahr and Erft floods, and asks how much the soil state shaped the runoff.</p>
-    <h3>Planned work</h3>
+    <p>Observations hold only one drought like 2018–2020 in 75 years, too few to say how often it can happen. Module B runs the Module A drought method on CMIP6 climate models, including a 29-member large ensemble (CanESM5), to ask: do the models reproduce German soil-moisture drought, how rare is a 2018–20-like event in today's climate, and how does that change by 2061–2100 under a high-emission scenario (SSP3-7.0)?</p>
+    <h3>Work</h3>
     <ul>
-      <li>Soil moisture in the days and weeks before each event from ERA5-Land, compared with the same calendar period in other years.</li>
-      <li>Event rainfall from ERA5-Land hourly data compared with DWD station observations.</li>
-      <li>A simple SCS curve-number runoff storyline: the same rain falling on dry, normal and wet soil.</li>
+      <li>Monthly soil moisture, rain, evaporation and temperature for Germany from 44 CMIP6 runs (6 models), read from the public Pangeo archive.</li>
+      <li>Model evaluation against ERA5-Land, 1950–2014: seasonal cycle, persistence of anomalies, longest droughts.</li>
+      <li>Return period of a 2018–20-like event in past, present and future 40-year windows, with bootstrap uncertainty.</li>
+      <li>A short check of the July 2021 Ahr flood rainfall: how much a coarse dataset smooths a flash-flood extreme compared with 1 km observations.</li>
     </ul>
-    <div class="kw"><span>Flash floods</span><span>Antecedent soil moisture</span><span>ERA5-Land hourly</span><span>DWD</span><span>Runoff</span></div>
+    <p class="note">Results will be added here when the analysis is complete.</p>
+    <div class="kw"><span>CMIP6</span><span>Large ensemble</span><span>Model evaluation</span><span>Return periods</span><span>SSP3-7.0</span><span>Python</span></div>
   </div>
 
   <div class="subpanel" id="dr-c">
-    <span class="status plan">Planned</span>
+    <span class="status plan">Planned · Jan 2027</span>
     <h3>Overview</h3>
-    <p>Can the ground itself show the drought? When water storage falls, the land surface rises by a few millimetres as the load decreases. Module C compares GNSS vertical motion at German stations with modelled hydrological loading and with GRACE.</p>
+    <p>Can the ground itself show the drought? When water storage falls, the land surface rises by a few millimetres as the load decreases. Module C compares GNSS vertical motion at German stations with GRACE water storage and ERA5-Land soil water, and looks at one station in Türkiye where seasonal water loading and earthquake displacement overlap.</p>
     <h3>Planned work</h3>
     <ul>
-      <li>Daily GNSS vertical positions for selected German stations from the Nevada Geodetic Laboratory.</li>
-      <li>Comparison with hydrological and atmospheric loading predictions and with GRACE total water storage, 2018–2022.</li>
-      <li>A station outside Germany as a contrast case.</li>
+      <li>Daily GNSS vertical positions for long-running German stations from the Nevada Geodetic Laboratory.</li>
+      <li>Time-series decomposition: trend, annual and semi-annual cycles, offsets and residuals.</li>
+      <li>Comparison of the residual motion with GRACE and ERA5-Land, 2018–2022.</li>
+      <li>One station in Türkiye: separating the seasonal water signal from the 2023 earthquake step.</li>
     </ul>
-    <div class="kw"><span>GNSS</span><span>Hydrological loading</span><span>GRACE</span><span>Geodesy</span></div>
+    <div class="kw"><span>GNSS</span><span>Hydrological loading</span><span>Time-series decomposition</span><span>GRACE</span><span>Geodesy</span></div>
+  </div>
+
+  <div class="subpanel" id="dr-d">
+    <span class="status plan">Planned · Jan 2027</span>
+    <h3>Overview</h3>
+    <p>Does a model trained on the past still work when the climate changes? Module D predicts monthly soil moisture from rain and evaporation, trains on 1950–1999 and tests on 2000–2024, and compares a linear model with a random forest against a random train/test split.</p>
+    <h3>Planned work</h3>
+    <ul>
+      <li>Training and testing in time order versus a random split, to show how a changing climate affects prediction error.</li>
+      <li>Linking the error to the rising evaporation share of recent droughts found in Module A.</li>
+    </ul>
+    <div class="kw"><span>Machine learning</span><span>Non-stationarity</span><span>Model generalisation</span><span>Python</span></div>
   </div>
 </section>
 
@@ -757,7 +772,7 @@
 <!-- NOW -->
 <section class="view" id="v-now">
   <h2>Now</h2>
-  <p>Working on <a href="#drought">Germany's water extremes</a>: the drought module (1950–2024, ERA5-Land and GRACE) is complete; next are soil moisture before the 2016 and 2021 floods and GNSS ground motion. Also continuing German studies towards B2 in 2027.</p>
+  <p>Working on <a href="#drought">Germany's water extremes</a>: the drought module (1950–2024, ERA5-Land and GRACE) is complete; now running the same analysis on CMIP6 climate models, then GNSS ground motion. Also continuing German studies towards B2 in 2027.</p>
 </section>
 
 <!-- CONTACT -->
@@ -810,5 +825,7 @@
   route();
 </script>
 
+<!-- GoatCounter: cookie-free visitor statistics (anuhya.goatcounter.com) -->
+<script data-goatcounter="https://anuhya.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
