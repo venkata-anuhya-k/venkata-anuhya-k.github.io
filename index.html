@@ -264,12 +264,12 @@
   <h3>Ongoing</h3>
   <div class="grid2">
     <div class="card">
-      <span class="status">In progress · Modules A and B complete (B: main analysis)</span>
+      <span class="status">In progress · Modules A and B complete</span>
       <h3>Germany's water extremes: drought, soil water and ground motion</h3>
       <p>An exploratory analysis of German water extremes with open data: multi-year soil-moisture drought since 1950 (ERA5-Land, GRACE), drought in CMIP6 climate models, GNSS ground motion as a water-storage signal, and machine learning under a changing climate.</p>
       <div class="kw"><span>Drought</span><span>ERA5-Land</span><span>GRACE</span><span>CMIP6</span><span>Python</span></div>
       <p class="note">Last updated: 18 Dec 2026</p>
-      <ul class="log"><li>18 Dec 2026: Module B main analysis complete: 44 CMIP6 runs, model evaluation, return periods of a 2018–20-like drought, winter refill and drivers.</li><li>17 Dec 2026: Module A (drought, 1950–2024) complete; release v0.1.0 with DOI.</li><li>Dec 2026: started; data access and processing workflow set up.</li></ul>
+      <ul class="log"><li>18 Dec 2026: Module B complete, incl. soil moisture before the 2016 and 2021 flash floods. Main analysis: 44 CMIP6 runs, model evaluation, return periods of a 2018–20-like drought, winter refill and drivers.</li><li>17 Dec 2026: Module A (drought, 1950–2024) complete; release v0.1.0 with DOI.</li><li>Dec 2026: started; data access and processing workflow set up.</li></ul>
       <a class="more" href="#drought">Open project →</a>
     </div>
   </div>
@@ -319,7 +319,7 @@
   <a class="back" href="#projects">← All projects</a>
   <h2>Germany's water extremes: drought, soil water and ground motion</h2>
   <p class="sub">Personal project · 2026 · Python · ERA5-Land, GRACE, CMIP6, GNSS · Exploratory analysis, not peer-reviewed</p>
-  <nav class="subtabs"><a href="#" class="subtab active" data-sp="dr-a">Module A · Drought</a><a href="#" class="subtab" data-sp="dr-b">Module B · Climate models</a><a href="#" class="subtab" data-sp="dr-c">Module C · Ground motion</a><a href="#" class="subtab" data-sp="dr-d">Module D · Machine learning</a></nav>
+  <nav class="subtabs"><a href="#" class="subtab active" data-sp="dr-a">Module A · Drought</a><a href="#" class="subtab" data-sp="dr-b">Module B · Climate models and floods</a><a href="#" class="subtab" data-sp="dr-c">Module C · Ground motion</a><a href="#" class="subtab" data-sp="dr-d">Module D · Machine learning</a></nav>
 
   <div class="subpanel show" id="dr-a">
     <span class="status done">Complete · v0.1.0, Dec 2026</span>
@@ -376,9 +376,9 @@
   </div>
 
   <div class="subpanel" id="dr-b">
-    <span class="status">In progress · main analysis complete, Dec 2026</span>
+    <span class="status done">Complete · Dec 2026</span>
     <h3>Overview</h3>
-    <p>Observations hold only one drought like 2018–2020 in 75 years, too few to say how often it can happen. Module B runs the Module A drought method on CMIP6 climate models, including a 29-member large ensemble (CanESM5), to ask: do the models reproduce German soil-moisture drought, how rare is a 2018–20-like event, how does that change by 2061–2100 under a high-emission scenario (SSP3-7.0), and why do the models disagree?</p>
+    <p>Observations hold only one drought like 2018–2020 in 75 years, too few to say how often it can happen. Module B runs the Module A drought method on CMIP6 climate models, including a 29-member large ensemble (CanESM5), to ask: do the models reproduce German soil-moisture drought, how rare is a 2018–20-like event, how does that change by 2061–2100 under a high-emission scenario (SSP3-7.0), and why do the models disagree? Part B2 then turns to floods: how wet was the soil before the flash floods in Braunsbach and Simbach (2016) and the Ahr valley (2021), and how much did that change the runoff?</p>
     <h3>Key results</h3>
     <div class="card">
       <table class="res">
@@ -388,6 +388,9 @@
         <tr><td>How rare is 2018–20?</td><td>In CanESM5, a drought at least as severe occurs about once in 166 years in 1951–1990 and once in 64 years in 1995–2034 (range 46–105).</td></tr>
         <tr><td>What about the future?</td><td>By 2061–2100, four of six models spend 60–80% of months in drought (thresholds fixed at 1950–2014); CanESM5 39%; one model barely changes.</td></tr>
         <tr><td>Why do models disagree?</td><td>Warming dries the soil in every model by a similar amount; whether winter rain still refills the soil decides the outcome. More extra winter rain goes with fewer winters that fail to refill (r = −0.84 across six models).</td></tr>
+        <tr><td>How wet before the floods?</td><td>Before the 2021 Ahr flood the soil was the wettest of 34 years for mid-July, after the wettest 30 days on record; before Simbach 2016 wetter than 85% of years, before Braunsbach 2016 than 64%.</td></tr>
+        <tr><td>Do coarse data see the rain?</td><td>ERA5-Land caught only about half of the highest gauge's rain in the two local 2016 thunderstorms, but matched the large-scale Ahr rain.</td></tr>
+        <tr><td>Did the soil matter?</td><td>In a simple curve-number storyline the same rain gives 3–4 times more runoff on wet than on dry soil.</td></tr>
       </table>
     </div>
     <div class="card">
@@ -402,6 +405,14 @@
       <div class="chart-title">B3 · Winter refill and drivers: rain vs warming</div>
       <img class="fig" src="https://raw.githubusercontent.com/venkata-anuhya-k/germany-water-extremes/main/figures/B3_model_drivers.png" alt="Share of winters that fail to refill the soil, winter rain change versus refill, and rain versus warming contributions per model" loading="lazy">
     </div>
+    <div class="card">
+      <div class="chart-title">B4 · Soil moisture before the flash floods, and event rain grid vs gauges</div>
+      <img class="fig" src="https://raw.githubusercontent.com/venkata-anuhya-k/germany-water-extremes/main/figures/B4_flood_antecedent_conditions.png" alt="Root-zone soil moisture in the 90 days before the Braunsbach, Simbach and Ahr floods compared with other years, and event rain from ERA5-Land and rain gauges" loading="lazy">
+    </div>
+    <div class="card">
+      <div class="chart-title">B5 · Same rain, different soil: runoff storyline</div>
+      <img class="fig" src="https://raw.githubusercontent.com/venkata-anuhya-k/germany-water-extremes/main/figures/B5_runoff_storyline.png" alt="Curve-number runoff from the same rain on dry, normal and wet soil for the three floods" loading="lazy">
+    </div>
     <h3>Method</h3>
     <div class="flow">
       <span class="step">CMIP6 from Pangeo cloud</span><span class="arr">→</span>
@@ -409,19 +420,18 @@
       <span class="step">z-scores vs 1950–2014</span><span class="arr">→</span>
       <span class="step">Evaluation vs ERA5-Land</span><span class="arr">→</span>
       <span class="step">Return periods (bootstrap)</span><span class="arr">→</span>
-      <span class="step">Winter refill and drivers</span>
+      <span class="step">Winter refill and drivers</span><span class="arr">→</span>
+      <span class="step">Soil before floods (ERA5-Land daily, DWD gauges)</span><span class="arr">→</span>
+      <span class="step">Runoff storyline</span>
     </div>
-    <h3>Still to do</h3>
-    <ul>
-      <li>A short check of the July 2021 Ahr flood rainfall: how much a coarse dataset smooths a flash-flood extreme compared with 1 km observations.</li>
-    </ul>
     <h3>Limitations</h3>
     <ul>
       <li>Models report total-column soil water, ERA5-Land the top 1 m; they are compared as z-scores, not amounts.</li>
       <li>Five of the six models have only three runs, so their return periods are very uncertain; the winter-rain link rests on six models.</li>
       <li>CanESM5 warms more than most CMIP6 models; the rain–warming split is statistical, not causal.</li>
+      <li>B2 regions are simple circles and a box; ~10 km ERA5-Land cells only roughly resolve the small 2016 catchments; the curve number is illustrative, so B5 is a storyline, not a runoff model.</li>
     </ul>
-    <div class="kw"><span>CMIP6</span><span>Large ensemble</span><span>Model evaluation</span><span>Return periods</span><span>SSP3-7.0</span><span>Python</span></div>
+    <div class="kw"><span>CMIP6</span><span>Large ensemble</span><span>Model evaluation</span><span>Return periods</span><span>Flash floods</span><span>Antecedent soil moisture</span><span>DWD</span><span>Python</span></div>
     <div class="actions"><a href="https://github.com/venkata-anuhya-k/germany-water-extremes" target="_blank" rel="noopener">View on GitHub</a><a class="alt" href="#projects">Back to projects</a></div>
   </div>
 
