@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Venkata Anuhya Kavalakuntla | Natural Hazards and Risk Researcher</title>
 <meta name="description" content="Venkata Anuhya Kavalakuntla: natural hazards and risk researcher working on flood damage modelling, seismic hazard, cascading events and catastrophe modelling with Python, SQL and GIS. Munich, Germany.">
-<meta name="keywords" content="natural hazards, flood damage modelling, flood vulnerability, seismic hazard, drought, soil moisture, ERA5-Land, GRACE, cascading events, catastrophe modelling, NatCat, risk analytics, Python, SQL, GIS, Munich, Germany">
+<meta name="keywords" content="natural hazards, flood damage modelling, flood vulnerability, seismic hazard, drought, soil moisture, ERA5-Land, GRACE, CMIP6, flash floods, KOSTRA-DWD, cascading events, catastrophe modelling, NatCat, risk analytics, Python, SQL, GIS, Munich, Germany">
 <meta property="og:title" content="Venkata Anuhya Kavalakuntla | Natural Hazards and Risk Researcher">
 <meta property="og:description" content="Flood damage, seismic hazard and catastrophe modelling with Python, SQL and GIS.">
 <meta property="og:type" content="profile">
@@ -169,7 +169,7 @@
     </ul>
     <h3>Key work</h3>
     <ul>
-      <li>Germany's water extremes: multi-year drought since 1950 from ERA5-Land and GRACE (Module A complete)</li>
+      <li>Germany's water extremes: multi-year drought since 1950 (ERA5-Land, GRACE, CMIP6) and rainfall and soil moisture before recent flash floods (v0.3.0)</li>
       <li>Cascading seismic damage, 2023 Turkey–Syria sequence</li>
       <li>Master's thesis on flood damage modelling with (re-)insurance perspectives, developed with an industry partner</li>
       <li>Catastrophe portfolio analysis in SQL, a disaster database comparison and an LLM extraction pilot</li>
@@ -201,7 +201,7 @@
       <div class="when">Jun 2026 to present · Flood &amp; Climate Risk Analytics (independent projects)</div>
       <h3>Independent researcher, natural hazards</h3>
       <ul>
-        <li>Analysed multi-year soil-moisture drought in Germany, 1950–2024, with ERA5-Land and GRACE; the first module is published with code and a DOI (<a href="#drought">project</a>).</li>
+        <li>Analysed multi-year soil-moisture drought in Germany, 1950–2024, with ERA5-Land, GRACE and six CMIP6 models, and the soil moisture and rainfall intensity before three flash floods; published with code, a research report and a DOI (<a href="#drought">project</a>).</li>
         <li>Compared how EM-DAT and Wikimpacts record the same tropical cyclones in India, 2020–2021.</li>
         <li>Tested LLM extraction of disaster impacts from English and Telugu news reports against manual annotation.</li>
         <li>Built a catastrophe portfolio analysis in SQL on synthetic data and wrote a construction risk note on the REFHYNE II electrolyser project.</li>
@@ -269,7 +269,7 @@
       <p>An exploratory analysis of German water extremes with open data: multi-year soil-moisture drought since 1950 (ERA5-Land, GRACE), drought in CMIP6 climate models, GNSS ground motion as a water-storage signal, and machine learning under a changing climate.</p>
       <div class="kw"><span>Drought</span><span>ERA5-Land</span><span>GRACE</span><span>CMIP6</span><span>Python</span></div>
       <p class="note">Last updated: 18 Dec 2026</p>
-      <ul class="log"><li>18 Dec 2026: Module B complete, incl. soil moisture before the 2016 and 2021 flash floods. Main analysis: 44 CMIP6 runs, model evaluation, return periods of a 2018–20-like drought, winter refill and drivers.</li><li>17 Dec 2026: Module A (drought, 1950–2024) complete; release v0.1.0 with DOI.</li><li>Dec 2026: started; data access and processing workflow set up.</li></ul>
+      <ul class="log"><li>23 Dec 2026: v0.3.0 – rain intensity at DWD 10-minute gauges against KOSTRA-DWD-2020 design rainfall, a CDO cross-check, and an updated research report.</li><li>18 Dec 2026: Module B complete, incl. soil moisture before the 2016 and 2021 flash floods. Main analysis: 44 CMIP6 runs, model evaluation, return periods of a 2018–20-like drought, winter refill and drivers.</li><li>17 Dec 2026: Module A (drought, 1950–2024) complete; release v0.1.0 with DOI.</li><li>Dec 2026: started; data access and processing workflow set up.</li></ul>
       <a class="more" href="#drought">Open project →</a>
     </div>
   </div>
@@ -376,9 +376,9 @@
   </div>
 
   <div class="subpanel" id="dr-b">
-    <span class="status done">Complete · Dec 2026</span>
+    <span class="status done">Complete · v0.3.0, Dec 2026</span>
     <h3>Overview</h3>
-    <p>Observations hold only one drought like 2018–2020 in 75 years, too few to say how often it can happen. Module B runs the Module A drought method on CMIP6 climate models, including a 29-member large ensemble (CanESM5), to ask: do the models reproduce German soil-moisture drought, how rare is a 2018–20-like event, how does that change by 2061–2100 under a high-emission scenario (SSP3-7.0), and why do the models disagree? Part B2 then turns to floods: how wet was the soil before the flash floods in Braunsbach and Simbach (2016) and the Ahr valley (2021), and how much did that change the runoff?</p>
+    <p>Observations hold only one drought like 2018–2020 in 75 years, too few to say how often it can happen. Module B runs the Module A drought method on CMIP6 climate models, including a 29-member large ensemble (CanESM5), to ask: do the models reproduce German soil-moisture drought, how rare is a 2018–20-like event, how does that change by 2061–2100 under a high-emission scenario (SSP3-7.0), and why do the models disagree? Part B2 then turns to floods: how wet was the soil before the flash floods in Braunsbach and Simbach (2016) and the Ahr valley (2021), how intense was the rain from 10 minutes to 24 hours, and how much did the soil state change the runoff?</p>
     <h3>Key results</h3>
     <div class="card">
       <table class="res">
@@ -391,6 +391,7 @@
         <tr><td>How wet before the floods?</td><td>Before the 2021 Ahr flood the soil was the wettest of 34 years for mid-July, after the wettest 30 days on record; before Simbach 2016 wetter than 85% of years, before Braunsbach 2016 than 64%.</td></tr>
         <tr><td>Do coarse data see the rain?</td><td>ERA5-Land caught only about half of the highest gauge's rain in the two local 2016 thunderstorms, but matched the large-scale Ahr rain.</td></tr>
         <tr><td>Did the soil matter?</td><td>In a simple curve-number storyline the same rain gives 3–4 times more runoff on wet than on dry soil.</td></tr>
+        <tr><td>How intense was the rain?</td><td>Two routes to a flash flood. Braunsbach: a short burst above the KOSTRA-DWD-2020 100-year level for 1 hour (47.6 mm) on moderately wet soil. Simbach and the Ahr: only 1- to 13-year levels per hour, but above the 100-year level over 24 hours (101–141 mm) on wet and record-wet soil.</td></tr>
       </table>
     </div>
     <div class="card">
@@ -413,6 +414,10 @@
       <div class="chart-title">B5 · Same rain, different soil: runoff storyline</div>
       <img class="fig" src="https://raw.githubusercontent.com/venkata-anuhya-k/germany-water-extremes/main/figures/B5_runoff_storyline.png" alt="Curve-number runoff from the same rain on dry, normal and wet soil for the three floods" loading="lazy">
     </div>
+    <div class="card">
+      <div class="chart-title">B6 · How intense was the rain? 10-minute gauges against KOSTRA-DWD-2020</div>
+      <img class="fig" src="https://raw.githubusercontent.com/venkata-anuhya-k/germany-water-extremes/main/figures/B6_subhourly_rain.png" alt="Largest rain totals from 10 minutes to 24 hours at one gauge per flood compared with KOSTRA 1-, 10- and 100-year levels, and cumulative rain over two days" loading="lazy">
+    </div>
     <h3>Method</h3>
     <div class="flow">
       <span class="step">CMIP6 from Pangeo cloud</span><span class="arr">→</span>
@@ -422,17 +427,20 @@
       <span class="step">Return periods (bootstrap)</span><span class="arr">→</span>
       <span class="step">Winter refill and drivers</span><span class="arr">→</span>
       <span class="step">Soil before floods (ERA5-Land daily, DWD gauges)</span><span class="arr">→</span>
-      <span class="step">Runoff storyline</span>
+      <span class="step">Runoff storyline</span><span class="arr">→</span>
+      <span class="step">10-minute rain vs KOSTRA-DWD-2020</span>
     </div>
+    <p>Cross-check: the soil-moisture anomaly step was repeated with CDO (Climate Data Operators) in Linux (WSL); it agrees with the Python workflow (r = 0.9999 over 899 months).</p>
     <h3>Limitations</h3>
     <ul>
       <li>Models report total-column soil water, ERA5-Land the top 1 m; they are compared as z-scores, not amounts.</li>
       <li>Five of the six models have only three runs, so their return periods are very uncertain; the winter-rain link rests on six models.</li>
       <li>CanESM5 warms more than most CMIP6 models; the rain–warming split is statistical, not causal.</li>
       <li>B2 regions are simple circles and a box; ~10 km ERA5-Land cells only roughly resolve the small 2016 catchments; the curve number is illustrative, so B5 is a storyline, not a runoff model.</li>
+      <li>Gauges are points: the nearest 10-minute gauge to Braunsbach is 9 km away and no gauge measured the storm core over the town.</li>
     </ul>
-    <div class="kw"><span>CMIP6</span><span>Large ensemble</span><span>Model evaluation</span><span>Return periods</span><span>Flash floods</span><span>Antecedent soil moisture</span><span>DWD</span><span>Python</span></div>
-    <div class="actions"><a href="https://github.com/venkata-anuhya-k/germany-water-extremes" target="_blank" rel="noopener">View on GitHub</a><a class="alt" href="#projects">Back to projects</a></div>
+    <div class="kw"><span>CMIP6</span><span>Large ensemble</span><span>Model evaluation</span><span>Return periods</span><span>Flash floods</span><span>Antecedent soil moisture</span><span>Sub-hourly rainfall</span><span>KOSTRA-DWD</span><span>DWD</span><span>CDO</span><span>Python</span></div>
+    <div class="actions"><a href="https://github.com/venkata-anuhya-k/germany-water-extremes" target="_blank" rel="noopener">View on GitHub</a><a href="https://doi.org/10.5281/zenodo.25321770" target="_blank" rel="noopener">DOI 10.5281/zenodo.25321770</a><a class="alt" href="#projects">Back to projects</a></div>
   </div>
 
   <div class="subpanel" id="dr-c">
@@ -755,7 +763,7 @@
   <h2>Skills and tools</h2>
   <p class="sub">Grouped by use.</p>
   <div class="grid2">
-    <div class="card"><h3>Programming and data</h3><div class="kw"><span>Python</span><span>Pandas</span><span>NumPy</span><span>GeoPandas</span><span>SciPy</span><span>R</span><span>SQL</span><span>Git</span></div></div>
+    <div class="card"><h3>Programming and data</h3><div class="kw"><span>Python</span><span>Pandas</span><span>NumPy</span><span>GeoPandas</span><span>SciPy</span><span>R</span><span>SQL</span><span>Git</span><span>CDO</span><span>Linux shell (WSL, basic)</span></div></div>
     <div class="card"><h3>GIS and hazard modelling</h3><div class="kw"><span>QGIS</span><span>ArcGIS</span><span>Google Earth Engine</span><span>HEC-RAS (UNESCO training)</span><span>openLISEM (training)</span></div></div>
     <div class="card"><h3>Surveying and setting out</h3><div class="kw"><span>GNSS/RTK</span><span>DGPS</span><span>Total station (Leica, Topcon)</span><span>UAV photogrammetry</span><span>CloudCompare</span><span>AutoCAD 2D</span></div></div>
     <div class="card"><h3>Structural and earthquake engineering</h3><div class="kw"><span>Eurocode 8</span><span>SAP2000 (pushover analysis)</span><span>STAAD</span><span>Revit</span><span>EMS-98 damage grading</span></div></div>
@@ -817,7 +825,7 @@
 <!-- NOW -->
 <section class="view" id="v-now">
   <h2>Now</h2>
-  <p>Working on <a href="#drought">Germany's water extremes</a>: the drought module (1950–2024, ERA5-Land and GRACE) is complete; the same analysis on CMIP6 climate models is done (a 29-member large ensemble); next is GNSS ground motion. Also continuing German studies towards B2 in 2027.</p>
+  <p>Working on <a href="#drought">Germany's water extremes</a>: the drought module (1950–2024, ERA5-Land and GRACE) and the climate-model and flash-flood module are complete (v0.3.0, Dec 2026, now including 10-minute rainfall against KOSTRA-DWD-2020); next are machine learning and GNSS ground motion. Also continuing German studies towards B2 in 2027.</p>
 </section>
 
 <!-- CONTACT -->
