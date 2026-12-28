@@ -172,7 +172,7 @@
       <li>Germany's water extremes: multi-year drought since 1950 (ERA5-Land, GRACE, CMIP6) and rainfall and soil moisture before recent flash floods (v0.3.0)</li>
       <li>Cascading seismic damage, 2023 Turkey–Syria sequence</li>
       <li>Master's thesis on flood damage modelling with (re-)insurance perspectives, developed with an industry partner</li>
-      <li>Catastrophe portfolio analysis in SQL, a disaster database comparison and an LLM extraction pilot</li>
+      <li>Bridge monitoring alarm (KW51), catastrophe portfolio analysis in SQL, a disaster database comparison and an LLM extraction pilot</li>
     </ul>
     <h3>Skills and languages</h3>
     <p>Python, SQL, CDO, GIS, climate data (ERA5-Land, GRACE, CMIP6), surveying and UAV photogrammetry. English (C2), German (B1, B2 course in progress), Telugu, Hindi.</p>
@@ -204,6 +204,7 @@
         <li>Analysed multi-year soil-moisture drought in Germany, 1950–2024, with ERA5-Land, GRACE and six CMIP6 models, and the soil moisture and rainfall intensity before three flash floods; published with code, a research report and a DOI (<a href="#drought">project</a>).</li>
         <li>Compared how EM-DAT and Wikimpacts record the same tropical cyclones in India, 2020–2021.</li>
         <li>Tested LLM extraction of disaster impacts from English and Telugu news reports against manual annotation.</li>
+        <li>Built a temperature-corrected alarm on natural frequencies of the KW51 railway bridge from open monitoring data, tested on its 2019 retrofit (<a href="#kw51">project</a>).</li>
         <li>Built a catastrophe portfolio analysis in SQL on synthetic data and wrote a construction risk note on the REFHYNE II electrolyser project.</li>
         <li>Published short analyses of recent flood events, including the Nepal–Tibet glacier-collapse flood (Aug 2026).</li>
       </ul>
@@ -275,6 +276,12 @@
   </div>
   <h3>Completed</h3>
   <div class="grid2">
+    <div class="card">
+      <h3>Bridge monitoring alarm (KW51)</h3>
+      <p>A temperature-corrected alarm on natural frequencies, tested on a real retrofit.</p>
+      <div class="kw"><span>Structural health monitoring</span><span>Python</span><span>Statistics</span></div>
+      <a class="more" href="#kw51">Open project →</a>
+    </div>
     <div class="card">
       <h3>Cascading seismic damage</h3>
       <p>Special project on the 2023 Turkey–Syria earthquake sequence.</p>
@@ -536,6 +543,37 @@
 </section>
 
 <!-- PROJECT DETAIL: SQL -->
+<!-- PROJECT DETAIL: KW51 BRIDGE MONITORING -->
+<section class="view" id="v-kw51">
+  <a class="back" href="#projects">← All projects</a>
+  <h2>Bridge monitoring alarm (KW51)</h2>
+  <p class="sub">Personal project · Dec 2026 · Open monitoring data from KU Leuven</p>
+  <h3>Overview</h3>
+  <p>Can a simple alarm on a bridge's natural frequencies stay quiet when only the temperature changes, and react when the structure really changes? The KW51 steel railway bridge in Leuven was monitored for 15 months and retrofitted in 2019, which gives a known change to test against.</p>
+  <h3>What was done</h3>
+  <ul>
+    <li>Read hourly natural frequencies (identified by KU Leuven with operational modal analysis) and steel temperature; used the five modes tracked most often.</li>
+    <li>Fitted a linear temperature model per mode on a reference period before the retrofit, leaving out hours below 0 °C, where the frequencies jump.</li>
+    <li>Combined the daily temperature-corrected residuals of all five modes into one Hotelling T² value, with the alarm limit at the 99th percentile of the reference period.</li>
+    <li>Checked the alarm on an unseen period before the retrofit, then on the retrofit and the months after it.</li>
+  </ul>
+  <h3>Key results</h3>
+  <ul>
+    <li>Unseen check period (April to mid-May 2019): alarm on 2 of 44 days.</li>
+    <li>From the first day of the retrofit (15 May 2019) the alarm stayed on; T² rose by two to three orders of magnitude.</li>
+    <li>Temperature sensitivity was small: about −0.01 % to −0.08 % per °C, depending on the mode.</li>
+  </ul>
+  <div class="card"><img src="https://raw.githubusercontent.com/venkata-anuhya-k/kw51-bridge-shm-alarm/main/figures/F3_alarm_chart.png" alt="Daily Hotelling T-squared values with the alarm limit, quiet before the retrofit and far above the limit from 15 May 2019" style="width:100%;height:auto"><p class="note">Figure: daily T² with the 99 % alarm limit. Data: Maes and Lombaert (2020), Zenodo, CC BY-NC-SA 4.0.</p></div>
+  <h3>Limitations</h3>
+  <ul>
+    <li>The alarm shows that the bridge changed; it cannot tell damage from strengthening.</li>
+    <li>The reference period covers steel temperatures of about 0 to 19 °C only.</li>
+    <li>Frequencies were identified by KU Leuven; raw accelerations were not processed.</li>
+  </ul>
+  <div class="kw"><span>Structural health monitoring</span><span>Natural frequencies</span><span>Temperature compensation</span><span>Hotelling T²</span><span>Control charts</span><span>Python</span></div>
+  <div class="actions"><a href="https://github.com/venkata-anuhya-k/kw51-bridge-shm-alarm" target="_blank" rel="noopener">View on GitHub</a><a class="alt" href="#projects">Back to projects</a></div>
+</section>
+
 <section class="view" id="v-sql">
   <a class="back" href="#projects">← All projects</a>
   <h2>Catastrophe portfolio analysis in SQL</h2>
@@ -849,10 +887,10 @@
 <script>
   var routes = {
     summary: 'v-summary', home: 'v-home', journey: 'v-journey', projects: 'v-projects',
-    drought: 'v-drought', special: 'v-special', sql: 'v-sql', db: 'v-db', llm: 'v-llm', refhyne: 'v-refhyne', thesis: 'v-thesis',
+    drought: 'v-drought', kw51: 'v-kw51', special: 'v-special', sql: 'v-sql', db: 'v-db', llm: 'v-llm', refhyne: 'v-refhyne', thesis: 'v-thesis',
     skills: 'v-skills', research: 'v-research', now: 'v-now', contact: 'v-contact'
   };
-  var tabFor = { 'v-summary':'summary', 'v-home':'home', 'v-journey':'journey', 'v-projects':'projects', 'v-drought':'projects', 'v-special':'projects', 'v-sql':'projects', 'v-db':'projects', 'v-llm':'projects', 'v-refhyne':'projects', 'v-thesis':'projects', 'v-skills':'skills', 'v-research':'research', 'v-now':'now', 'v-contact':'contact' };
+  var tabFor = { 'v-summary':'summary', 'v-home':'home', 'v-journey':'journey', 'v-projects':'projects', 'v-drought':'projects', 'v-kw51':'projects', 'v-special':'projects', 'v-sql':'projects', 'v-db':'projects', 'v-llm':'projects', 'v-refhyne':'projects', 'v-thesis':'projects', 'v-skills':'skills', 'v-research':'research', 'v-now':'now', 'v-contact':'contact' };
   function route() {
     var key = (location.hash || '#home').slice(1);
     if (!routes[key]) key = 'home';
