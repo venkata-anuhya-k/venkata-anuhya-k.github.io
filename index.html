@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Venkata Anuhya Kavalakuntla | Natural Hazards and Risk Researcher</title>
 <meta name="description" content="Venkata Anuhya Kavalakuntla: natural hazards and risk researcher working on flood damage modelling, seismic hazard, cascading events and catastrophe modelling with Python, SQL and GIS. Munich, Germany.">
-<meta name="keywords" content="natural hazards, flood damage modelling, flood vulnerability, seismic hazard, drought, soil moisture, ERA5-Land, GRACE, CMIP6, flash floods, KOSTRA-DWD, cascading events, catastrophe modelling, NatCat, risk analytics, Python, SQL, GIS, Munich, Germany">
+<meta name="keywords" content="natural hazards, flood damage modelling, flood vulnerability, seismic hazard, drought, soil moisture, ERA5-Land, GRACE, CMIP6, machine learning, spatial cross-validation, flash floods, KOSTRA-DWD, cascading events, catastrophe modelling, NatCat, risk analytics, Python, SQL, GIS, Munich, Germany">
 <meta property="og:title" content="Venkata Anuhya Kavalakuntla | Natural Hazards and Risk Researcher">
 <meta property="og:description" content="Flood damage, seismic hazard and catastrophe modelling with Python, SQL and GIS.">
 <meta property="og:type" content="profile">
@@ -169,7 +169,7 @@
     </ul>
     <h3>Key work</h3>
     <ul>
-      <li>Germany's water extremes: multi-year drought since 1950 (ERA5-Land, GRACE, CMIP6) and rainfall and soil moisture before recent flash floods (v0.3.0)</li>
+      <li>Germany's water extremes: multi-year drought since 1950 (ERA5-Land, GRACE, CMIP6) rainfall and soil moisture before recent flash floods, and machine-learning validation under a changing climate (v0.4.0)</li>
       <li>Cascading seismic damage, 2023 Turkey–Syria sequence</li>
       <li>Master's thesis on flood damage modelling with (re-)insurance perspectives, developed with an industry partner</li>
       <li>Bridge monitoring alarm (KW51), catastrophe portfolio analysis in SQL, a disaster database comparison and an LLM extraction pilot</li>
@@ -201,7 +201,7 @@
       <div class="when">Jun 2026 to present · Flood &amp; Climate Risk Analytics (independent projects)</div>
       <h3>Independent researcher, natural hazards</h3>
       <ul>
-        <li>Analysed multi-year soil-moisture drought in Germany, 1950–2024, with ERA5-Land, GRACE and six CMIP6 models, and the soil moisture and rainfall intensity before three flash floods; published with code, a research report and a DOI (<a href="#drought">project</a>).</li>
+        <li>Analysed multi-year soil-moisture drought in Germany, 1950–2024, with ERA5-Land, GRACE and six CMIP6 models, and the soil moisture and rainfall intensity before three flash floods; tested how well machine-learning models of soil moisture transfer to a warmer period; published with code, two research reports and a DOI (<a href="#drought">project</a>).</li>
         <li>Compared how EM-DAT and Wikimpacts record the same tropical cyclones in India, 2020–2021.</li>
         <li>Tested LLM extraction of disaster impacts from English and Telugu news reports against manual annotation.</li>
         <li>Built a temperature-corrected alarm on natural frequencies of the KW51 railway bridge from open monitoring data, tested on its 2019 retrofit (<a href="#kw51">project</a>).</li>
@@ -265,12 +265,12 @@
   <h3>Ongoing</h3>
   <div class="grid2">
     <div class="card">
-      <span class="status">In progress · Modules A and B complete</span>
+      <span class="status">In progress · Modules A, B and D complete</span>
       <h3>Germany's water extremes: drought, soil water and ground motion</h3>
       <p>An exploratory analysis of German water extremes with open data: multi-year soil-moisture drought since 1950 (ERA5-Land, GRACE), drought in CMIP6 climate models, GNSS ground motion as a water-storage signal, and machine learning under a changing climate.</p>
-      <div class="kw"><span>Drought</span><span>ERA5-Land</span><span>GRACE</span><span>CMIP6</span><span>Python</span></div>
+      <div class="kw"><span>Drought</span><span>ERA5-Land</span><span>GRACE</span><span>CMIP6</span><span>Machine learning</span><span>Python</span></div>
       <p class="note">Last updated: 18 Dec 2026</p>
-      <ul class="log"><li>23 Dec 2026: v0.3.0 – rain intensity at DWD 10-minute gauges against KOSTRA-DWD-2020 design rainfall, a CDO cross-check, and an updated research report.</li><li>18 Dec 2026: Module B complete, incl. soil moisture before the 2016 and 2021 flash floods. Main analysis: 44 CMIP6 runs, model evaluation, return periods of a 2018–20-like drought, winter refill and drivers.</li><li>17 Dec 2026: Module A (drought, 1950–2024) complete; release v0.1.0 with DOI.</li><li>Dec 2026: started; data access and processing workflow set up.</li></ul>
+      <ul class="log"><li>30 Dec 2026: v0.4.0 – Module D (machine learning tested with random, temporal and spatial cross-validation), A6 driver maps for every grid cell, and a short research report on Module D.</li><li>23 Dec 2026: v0.3.0 – rain intensity at DWD 10-minute gauges against KOSTRA-DWD-2020 design rainfall, a CDO cross-check, and an updated research report.</li><li>18 Dec 2026: Module B complete, incl. soil moisture before the 2016 and 2021 flash floods. Main analysis: 44 CMIP6 runs, model evaluation, return periods of a 2018–20-like drought, winter refill and drivers.</li><li>17 Dec 2026: Module A (drought, 1950–2024) complete; release v0.1.0 with DOI.</li><li>Dec 2026: started; data access and processing workflow set up.</li></ul>
       <a class="more" href="#drought">Open project →</a>
     </div>
   </div>
@@ -329,7 +329,7 @@
   <nav class="subtabs"><a href="#" class="subtab active" data-sp="dr-a">Module A · Drought</a><a href="#" class="subtab" data-sp="dr-b">Module B · Climate models and floods</a><a href="#" class="subtab" data-sp="dr-c">Module C · Ground motion</a><a href="#" class="subtab" data-sp="dr-d">Module D · Machine learning</a></nav>
 
   <div class="subpanel show" id="dr-a">
-    <span class="status done">Complete · v0.1.0, Dec 2026</span>
+    <span class="status done">Complete · v0.1.0, Dec 2026 · A6 added in v0.4.0</span>
     <h3>Overview</h3>
     <p>How unusual was the 2018–2020 drought in Germany, where did it hit, how deep did it reach, and what drove it? Module A answers these questions for 1950–2024 with ERA5-Land root-zone soil moisture (0–100 cm) and GRACE/GRACE-FO total water storage.</p>
     <h3>Key results</h3>
@@ -341,6 +341,7 @@
         <tr><td>Where?</td><td>The drought moved: nationwide in 2018, the east in 2019, the west in 2020. Only the east was dry in all three years.</td></tr>
         <tr><td>How deep?</td><td>GRACE confirms the signal (r = 0.49). The root zone recovered in 2021, but water below 1 m stayed about 6 cm short until 2023.</td></tr>
         <tr><td>Why?</td><td>Rain deficits were similar in all major droughts, but the share explained by extra evaporation rose from 17% before 2000 to 55% in 2018–19 and about 70% in 2020 and 2022.</td></tr>
+        <tr><td>Where did evaporation matter?</td><td>Fitted in every grid cell, extra evaporation outweighed missing rain in 2018–2020 in every well-fitted cell (median 67%). Missing rain mattered most in the east; in the south, rain was close to normal and evaporation dominated.</td></tr>
       </table>
     </div>
     <div class="card">
@@ -363,6 +364,10 @@
       <div class="chart-title">A5 · Missing rain vs extra evaporation in the seven most severe droughts</div>
       <img class="fig" src="https://raw.githubusercontent.com/venkata-anuhya-k/germany-water-extremes/main/figures/A5_drought_drivers.png" alt="Regression-based split of drought deficits into rain and evaporation parts for seven events" loading="lazy">
     </div>
+    <div class="card">
+      <div class="chart-title">A6 · Missing rain vs extra evaporation in 2018–2020, for every grid cell</div>
+      <img class="fig" src="https://raw.githubusercontent.com/venkata-anuhya-k/germany-water-extremes/main/figures/A6_drought_driver_maps_2018_2020.png" alt="Maps of the rain part, the evaporation part and the evaporation share of the 2018-2020 soil-moisture deficit in Germany" loading="lazy">
+    </div>
     <h3>Method</h3>
     <div class="flow">
       <span class="step">Earth Engine export</span><span class="arr">→</span>
@@ -370,7 +375,8 @@
       <span class="step">Percentiles and drought months</span><span class="arr">→</span>
       <span class="step">Events and maps</span><span class="arr">→</span>
       <span class="step">GRACE check</span><span class="arr">→</span>
-      <span class="step">Driver regression</span>
+      <span class="step">Driver regression</span><span class="arr">→</span>
+      <span class="step">Driver maps per cell</span>
     </div>
     <h3>Limitations</h3>
     <ul>
@@ -379,7 +385,7 @@
       <li>The driver split is statistical, not causal: rain and evaporation anomalies are correlated.</li>
     </ul>
     <div class="kw"><span>Multi-year drought</span><span>Soil moisture</span><span>ERA5-Land</span><span>GRACE</span><span>Google Earth Engine</span><span>Python</span><span>Climate extremes</span></div>
-    <div class="actions"><a href="https://github.com/venkata-anuhya-k/germany-water-extremes" target="_blank" rel="noopener">View on GitHub</a><a href="https://doi.org/10.5281/zenodo.25321770" target="_blank" rel="noopener">DOI 10.5281/zenodo.25321770</a><a class="alt" href="#projects">Back to projects</a></div>
+    <div class="actions"><a href="https://github.com/venkata-anuhya-k/germany-water-extremes/blob/main/Kavalakuntla_Drought_FlashFloods_Report_2026.pdf" target="_blank" rel="noopener">Research report (PDF)</a><a href="https://github.com/venkata-anuhya-k/germany-water-extremes" target="_blank" rel="noopener">View on GitHub</a><a href="https://doi.org/10.5281/zenodo.25321770" target="_blank" rel="noopener">DOI 10.5281/zenodo.25321770</a><a class="alt" href="#projects">Back to projects</a></div>
   </div>
 
   <div class="subpanel" id="dr-b">
@@ -447,7 +453,7 @@
       <li>Gauges are points: the nearest 10-minute gauge to Braunsbach is 9 km away and no gauge measured the storm core over the town.</li>
     </ul>
     <div class="kw"><span>CMIP6</span><span>Large ensemble</span><span>Model evaluation</span><span>Return periods</span><span>Flash floods</span><span>Antecedent soil moisture</span><span>Sub-hourly rainfall</span><span>KOSTRA-DWD</span><span>DWD</span><span>CDO</span><span>Python</span></div>
-    <div class="actions"><a href="https://github.com/venkata-anuhya-k/germany-water-extremes" target="_blank" rel="noopener">View on GitHub</a><a href="https://doi.org/10.5281/zenodo.25321770" target="_blank" rel="noopener">DOI 10.5281/zenodo.25321770</a><a class="alt" href="#projects">Back to projects</a></div>
+    <div class="actions"><a href="https://github.com/venkata-anuhya-k/germany-water-extremes/blob/main/Kavalakuntla_Drought_FlashFloods_Report_2026.pdf" target="_blank" rel="noopener">Research report (PDF)</a><a href="https://github.com/venkata-anuhya-k/germany-water-extremes" target="_blank" rel="noopener">View on GitHub</a><a href="https://doi.org/10.5281/zenodo.25321770" target="_blank" rel="noopener">DOI 10.5281/zenodo.25321770</a><a class="alt" href="#projects">Back to projects</a></div>
   </div>
 
   <div class="subpanel" id="dr-c">
@@ -465,15 +471,50 @@
   </div>
 
   <div class="subpanel" id="dr-d">
-    <span class="status plan">Planned · Jan 2027</span>
+    <span class="status done">Complete · v0.4.0, Dec 2026</span>
     <h3>Overview</h3>
-    <p>Does a model trained on the past still work when the climate changes? Module D predicts monthly soil moisture from rain and evaporation, trains on 1950–1999 and tests on 2000–2024, and compares a linear model with a random forest against a random train/test split.</p>
-    <h3>Planned work</h3>
+    <p>Does a model trained on the past still work when the climate changes? Module D predicts monthly root-zone soil-moisture anomalies from rain, evaporation and temperature with a linear model and a random forest. Both are tested in four ways: with a random split, trained on 1951–1999 and tested on 2000–2024, on new regions, and on new regions and the new period together, for the German mean and for 525 grid cells.</p>
+    <h3>Key results</h3>
+    <div class="card">
+      <table>
+        <tr><td>Random split</td><td>The random forest looks slightly better (RMSE 0.0102 vs 0.0108 m³/m³).</td></tr>
+        <tr><td>New period</td><td>Trained on 1951–1999 and tested on 2000–2024, the ranking reverses. In the 2018–2020 drought, the random forest's error is about 55% higher than the linear model's (0.0191 vs 0.0123 m³/m³).</td></tr>
+        <tr><td>Why?</td><td>The random forest cannot predict drier than its training data. It never went below −0.067 m³/m³, while the observed anomaly reached −0.104, so it was too wet in most cells.</td></tr>
+        <tr><td>Space and time</td><td>On the grid, the random forest's lead shrinks from 27% to 11% when both region and period are new. A new period is harder than a new region.</td></tr>
+      </table>
+    </div>
+    <div class="card">
+      <div class="chart-title">D1 · Skill under a random split and a split in time (German mean)</div>
+      <img class="fig" src="https://raw.githubusercontent.com/venkata-anuhya-k/germany-water-extremes/main/figures/D1_ml_skill_random_vs_time_split.png" alt="Bar charts of RMSE and R-squared for the linear model and the random forest under a random split and a time split" loading="lazy">
+    </div>
+    <div class="card">
+      <div class="chart-title">D2 · Observed and predicted soil moisture, 2000–2024 (models trained on 1951–1999)</div>
+      <img class="fig" src="https://raw.githubusercontent.com/venkata-anuhya-k/germany-water-extremes/main/figures/D2_ml_predicted_vs_observed_2000_2024.png" alt="Time series of observed and predicted soil-moisture anomalies from 2000 to 2024 with the 2018-2020 drought shaded" loading="lazy">
+    </div>
+    <div class="card">
+      <div class="chart-title">D4 · Grid cells: error when the region, the period or both are new</div>
+      <img class="fig" src="https://raw.githubusercontent.com/venkata-anuhya-k/germany-water-extremes/main/figures/D4_ml_skill_grid_space_time.png" alt="Bar chart of grid-cell RMSE under random, spatial, temporal and space-time validation, with a map of six test blocks" loading="lazy">
+    </div>
+    <div class="card">
+      <div class="chart-title">D5 · Where the models fail in 2018–2020</div>
+      <img class="fig" src="https://raw.githubusercontent.com/venkata-anuhya-k/germany-water-extremes/main/figures/D5_ml_error_maps_2018_2020.png" alt="Maps of observed soil moisture, the mean error of both models, and the number of months drier than any training month, 2018-2020" loading="lazy">
+    </div>
+    <h3>Method</h3>
+    <div class="flow">
+      <span class="step">ERA5-Land grids</span><span class="arr">→</span>
+      <span class="step">Anomalies vs 1950–1999</span><span class="arr">→</span>
+      <span class="step">Rain, evaporation and temperature inputs</span><span class="arr">→</span>
+      <span class="step">Linear model vs random forest</span><span class="arr">→</span>
+      <span class="step">Random, temporal, spatial and space–time tests</span><span class="arr">→</span>
+      <span class="step">Error maps 2018–2020</span>
+    </div>
+    <h3>Limitations</h3>
     <ul>
-      <li>Training and testing in time order versus a random split, to show how a changing climate affects prediction error.</li>
-      <li>Linking the error to the rising evaporation share of recent droughts found in Module A.</li>
+      <li>Target and inputs both come from ERA5-Land, so the models learn the land-surface model's behaviour, not measured soil moisture.</li>
+      <li>One time split and an untuned random forest; the grid runs use every third cell and no temperature input.</li>
     </ul>
-    <div class="kw"><span>Machine learning</span><span>Non-stationarity</span><span>Model generalisation</span><span>Python</span></div>
+    <div class="kw"><span>Machine learning</span><span>Random forest</span><span>Spatial cross-validation</span><span>Temporal validation</span><span>Non-stationarity</span><span>scikit-learn</span><span>Python</span></div>
+    <div class="actions"><a href="https://github.com/venkata-anuhya-k/germany-water-extremes/blob/main/Kavalakuntla_Drought_ML_Validation_Report_2027.pdf" target="_blank" rel="noopener">Research report (PDF)</a><a href="https://github.com/venkata-anuhya-k/germany-water-extremes" target="_blank" rel="noopener">View on GitHub</a><a href="https://doi.org/10.5281/zenodo.25321770" target="_blank" rel="noopener">DOI 10.5281/zenodo.25321770</a><a class="alt" href="#projects">Back to projects</a></div>
   </div>
 </section>
 
