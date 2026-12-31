@@ -172,7 +172,7 @@
       <li>Germany's water extremes: multi-year drought since 1950 (ERA5-Land, GRACE, CMIP6) rainfall and soil moisture before recent flash floods, and machine-learning validation under a changing climate (v0.4.0)</li>
       <li>Cascading seismic damage, 2023 Turkey–Syria sequence</li>
       <li>Master's thesis on flood damage modelling with (re-)insurance perspectives, developed with an industry partner</li>
-      <li>Bridge monitoring alarm (KW51), catastrophe portfolio analysis in SQL, a disaster database comparison and an LLM extraction pilot</li>
+      <li>Bridge monitoring alarm (KW51), overhead line sag and clearance on real terrain, catastrophe portfolio analysis in SQL, a disaster database comparison and an LLM extraction pilot</li>
     </ul>
     <h3>Skills and languages</h3>
     <p>Python, SQL, CDO, GIS, climate data (ERA5-Land, GRACE, CMIP6), surveying and UAV photogrammetry. English (C2), German (B1, B2 course in progress), Telugu, Hindi.</p>
@@ -205,6 +205,7 @@
         <li>Compared how EM-DAT and Wikimpacts record the same tropical cyclones in India, 2020–2021.</li>
         <li>Tested LLM extraction of disaster impacts from English and Telugu news reports against manual annotation.</li>
         <li>Built a temperature-corrected alarm on natural frequencies of the KW51 railway bridge from open monitoring data, tested on its 2019 retrofit (<a href="#kw51">project</a>).</li>
+        <li>Calculated conductor sag and ground clearance of overhead lines on real DGM1 terrain in Baden-Württemberg, including the change of state with temperature and the required tower height (<a href="#sag">project</a>).</li>
         <li>Built a catastrophe portfolio analysis in SQL on synthetic data and wrote a construction risk note on the REFHYNE II electrolyser project.</li>
         <li>Published short analyses of recent flood events, including the Nepal–Tibet glacier-collapse flood (Aug 2026).</li>
       </ul>
@@ -281,6 +282,12 @@
       <p>A temperature-corrected alarm on natural frequencies, tested on a real retrofit.</p>
       <div class="kw"><span>Structural health monitoring</span><span>Python</span><span>Statistics</span></div>
       <a class="more" href="#kw51">Open project →</a>
+    </div>
+    <div class="card">
+      <h3>Overhead line sag and clearance</h3>
+      <p>Conductor sag, ground clearance and required tower height on real DGM1 terrain.</p>
+      <div class="kw"><span>Overhead lines</span><span>Python</span><span>DGM1 / GIS</span></div>
+      <a class="more" href="#sag">Open project →</a>
     </div>
     <div class="card">
       <h3>Cascading seismic damage</h3>
@@ -615,6 +622,38 @@
   <div class="actions"><a href="https://github.com/venkata-anuhya-k/kw51-bridge-shm-alarm" target="_blank" rel="noopener">View on GitHub</a><a class="alt" href="#projects">Back to projects</a></div>
 </section>
 
+<!-- PROJECT DETAIL: OVERHEAD LINE SAG -->
+<section class="view" id="v-sag">
+  <a class="back" href="#projects">← All projects</a>
+  <h2>Overhead line sag and clearance</h2>
+  <p class="sub">Personal project · Dec 2026 · Open terrain data from LGL Baden-Württemberg</p>
+  <h3>Overview</h3>
+  <p>How much does a conductor sag on a hot day, and how high must the towers be so that it stays clear of the ground? Two hypothetical spans of about 350 m near Mühlacker and Ötisheim, one across a valley and one over a rise, were checked on real 1 m terrain data.</p>
+  <h3>What was done</h3>
+  <ul>
+    <li>Extracted terrain profiles between the towers from four DGM1 tiles (1 m grid, stated accuracy 0.15 m).</li>
+    <li>Calculated the horizontal tension from −20 °C to 80 °C with the change-of-state equation, for an Al/St 265/35 conductor (area and mass from EN 50182 tables).</li>
+    <li>Drew the exact catenary between towers at different heights and compared it with the parabola.</li>
+    <li>Checked the ground clearance against an assumed 8 m limit and found the lowest attachment height that keeps it, for four stringing tensions.</li>
+  </ul>
+  <h3>Key results</h3>
+  <ul>
+    <li>Span 1: from 10 °C to 80 °C the tension falls from 20.0 to 14.6 kN and the sag grows from 7.5 to 10.3 m; catenary and parabola agree within 1 cm.</li>
+    <li>On the valley crossing the clearance is never critical (39.5 m at 80 °C).</li>
+    <li>Span 2: with 40 m towers the conductor comes within 11.9 m of the crest; the required attachment height is 36.1 m.</li>
+    <li>Higher stringing tension lowers the towers: 38.2 m at 15 kN to 33.7 m at 30 kN, at the cost of stronger conductors and towers.</li>
+  </ul>
+  <div class="card"><img src="https://raw.githubusercontent.com/venkata-anuhya-k/overhead-line-sag-clearance/main/figures/P3_tower_height_check.png" alt="Conductor at 80 °C over the terrain of both spans, with the required attachment height and its change with stringing tension" style="width:100%;height:auto"><p class="note">Figure: conductor at 80 °C on both spans and the required attachment height. Terrain: DGM1, LGL Baden-Württemberg, Datenlizenz Deutschland.</p></div>
+  <h3>Limitations</h3>
+  <ul>
+    <li>Hypothetical spans and an assumed clearance limit; not a design to any standard.</li>
+    <li>No ice or wind loads, no creep, single conductor; E and α are typical values (sensitivity below 0.1 m).</li>
+    <li>Real route planning uses dedicated software such as PLS-CADD.</li>
+  </ul>
+  <div class="kw"><span>Overhead lines</span><span>Catenary</span><span>Change of state</span><span>Ground clearance</span><span>DGM1</span><span>Python</span></div>
+  <div class="actions"><a href="https://github.com/venkata-anuhya-k/overhead-line-sag-clearance" target="_blank" rel="noopener">View on GitHub</a><a class="alt" href="#projects">Back to projects</a></div>
+</section>
+
 <section class="view" id="v-sql">
   <a class="back" href="#projects">← All projects</a>
   <h2>Catastrophe portfolio analysis in SQL</h2>
@@ -928,10 +967,10 @@
 <script>
   var routes = {
     summary: 'v-summary', home: 'v-home', journey: 'v-journey', projects: 'v-projects',
-    drought: 'v-drought', kw51: 'v-kw51', special: 'v-special', sql: 'v-sql', db: 'v-db', llm: 'v-llm', refhyne: 'v-refhyne', thesis: 'v-thesis',
+    drought: 'v-drought', kw51: 'v-kw51', sag: 'v-sag', special: 'v-special', sql: 'v-sql', db: 'v-db', llm: 'v-llm', refhyne: 'v-refhyne', thesis: 'v-thesis',
     skills: 'v-skills', research: 'v-research', now: 'v-now', contact: 'v-contact'
   };
-  var tabFor = { 'v-summary':'summary', 'v-home':'home', 'v-journey':'journey', 'v-projects':'projects', 'v-drought':'projects', 'v-kw51':'projects', 'v-special':'projects', 'v-sql':'projects', 'v-db':'projects', 'v-llm':'projects', 'v-refhyne':'projects', 'v-thesis':'projects', 'v-skills':'skills', 'v-research':'research', 'v-now':'now', 'v-contact':'contact' };
+  var tabFor = { 'v-summary':'summary', 'v-home':'home', 'v-journey':'journey', 'v-projects':'projects', 'v-drought':'projects', 'v-kw51':'projects', 'v-sag':'projects', 'v-special':'projects', 'v-sql':'projects', 'v-db':'projects', 'v-llm':'projects', 'v-refhyne':'projects', 'v-thesis':'projects', 'v-skills':'skills', 'v-research':'research', 'v-now':'now', 'v-contact':'contact' };
   function route() {
     var key = (location.hash || '#home').slice(1);
     if (!routes[key]) key = 'home';
